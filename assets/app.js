@@ -300,10 +300,12 @@
         }).join("");
       }
       if (list) {
-        var rows = POSTS.filter(function (p) { return filter === "all" || p.rukn === filter; });
+        var rows = POSTS.filter(function (p) { return filter === "all" || p.rukn === filter; }).slice(0, 10);
         list.innerHTML = rows.length ? rows.map(function (p, i) { return rowHTML(p, i === 0); }).join("") :
           '<li style="padding: 32px 28px; font: 600 16px/1.4 Manrope, sans-serif; color: #4a5068">Bu ruknda hozirça yangilik yöq.</li>';
       }
+      var allLink = document.getElementById("allNewsLink");
+      if (allLink) allLink.href = "yangiliklar.html" + (filter === "all" ? "" : "?rukn=" + filter);
       reveal();
     }
     if (chipsBox) {
@@ -471,5 +473,66 @@
     reveal();
   }
 
-  window.MAQOLID = { home: home, article: article };
+  // ---------- all news page (search) ----------
+  // Eski va yangi yozuvni bir xil qiladi: "ko'rinmas" = "körinmas", "shu" = "şu".
+  function norm(t) {
+    return String(t || "").toLowerCase()
+      .replace(/o[‘’'`ʻʼ]/g, "ö")
+      .replace(/g[‘’'`ʻʼ]/g, "ğ")
+      .replace(/sh/g, "ş").replace(/ch/g, "ç")
+      .replace(/[‘’'`ʻʼ"«»“”]/g, "")
+      .replace(/\s+/g, " ").trim();
+  }
+  function allNews() {
+    loadPosts();
+    var params = new URLSearchParams(location.search);
+    var filter = RUKN[params.get("rukn")] ? params.get("rukn") : "all";
+    var input = document.getElementById("q"), chipsBox = document.getElementById("chips"),
+      list = document.getElementById("allList"), count = document.getElementById("count");
+    if (input) input.value = params.get("q") || "";
+    var index = POSTS.map(function (p) {
+      return { p: p, hay: norm([p.title, RUKN[p.rukn] || ""].concat(p.text || []).join(" ")) };
+    });
+    var CHIPS = [["all", "Hammasi"]].concat(RUKN_KEYS.map(function (k) { return [k, RUKN[k]]; }));
+    function syncUrl(q) {
+      var u = [];
+      if (q) u.push("q=" + encodeURIComponent(q));
+      if (filter !== "all") u.push("rukn=" + filter);
+      try { history.replaceState(null, "", location.pathname + (u.length ? "?" + u.join("&") : "")); } catch (e) {}
+    }
+    function render() {
+      var raw = input ? input.value.trim() : "";
+      var terms = norm(raw).split(" ").filter(Boolean);
+      chipsBox.innerHTML = CHIPS.map(function (c) {
+        var on = filter === c[0];
+        return '<button type="button" class="hv-btn" data-f="' + c[0] + '" aria-pressed="' + on + '" style="height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: ' +
+          (on ? "#012efb" : "#ffffff") + "; color: " + (on ? "#ffffff" : "#0a0b12") + "; box-shadow: " +
+          (on ? "none" : "0 1px 2px rgba(10,11,18,0.06), 0 8px 24px rgba(10,11,18,0.06)") + '; font: 700 14px/1 Manrope, sans-serif; cursor: pointer">' + c[1] + "</button>";
+      }).join("");
+      var rows = index.filter(function (x) {
+        if (filter !== "all" && x.p.rukn !== filter) return false;
+        for (var i = 0; i < terms.length; i++) if (x.hay.indexOf(terms[i]) < 0) return false;
+        return true;
+      }).map(function (x) { return x.p; });
+      list.innerHTML = rows.length ? rows.map(function (p, i) { return rowHTML(p, i === 0); }).join("") :
+        '<li style="padding: 32px 28px; font: 600 16px/1.4 Manrope, sans-serif; color: #4a5068">Hech narsa topilmadi. Boşqa söz bilan qidirib köring.</li>';
+      if (count) count.textContent = raw ? "«" + raw + "» böyiça " + rows.length + " ta natija" : rows.length + " ta yangilik";
+      syncUrl(raw);
+      reveal();
+    }
+    chipsBox.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-f]");
+      if (b) { filter = b.getAttribute("data-f"); render(); }
+    });
+    var timer = null;
+    if (input) {
+      input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(render, 120); });
+      input.addEventListener("keydown", function (e) { if (e.key === "Escape") { input.value = ""; render(); } });
+    }
+    var form = document.getElementById("searchForm");
+    if (form) form.addEventListener("submit", function (e) { e.preventDefault(); render(); if (input) input.blur(); });
+    render();
+  }
+
+  window.MAQOLID = { home: home, article: article, all: allNews };
 })();

@@ -1,0 +1,26 @@
+html{scroll-behavior:smooth}
+body{margin:0;background:#050a1c}
+*{box-sizing:border-box}
+a{color:#012efb}a:hover{color:#0a0b12}
+.wrap{max-width:1200px;margin:0 auto;padding-left:48px;padding-right:48px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
+.news-row{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;align-items:center;padding:20px 28px}
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center}
+.nav-links{display:flex;gap:28px}
+@keyframes mqpulse{0%,100%{opacity:1}50%{opacity:.35}}
+.pulse{animation:mqpulse 1.4s ease-in-out infinite}
+.caret{display:inline-block;width:0;height:.8em;margin-right:-4px;border-left:4px solid transparent;vertical-align:-.05em}.caret.on{border-left-color:#19c2ff}
+.dg{position:absolute;left:0;top:0;margin:0;font-family:'JetBrains Mono',monospace;font-weight:700;letter-spacing:0;white-space:pre}
+@media (max-width:900px){.wrap{padding-left:20px;padding-right:20px}.hero-grid,.two-col{grid-template-columns:minmax(0,1fr)}.news-row{grid-template-columns:112px minmax(0,1fr);gap:16px;padding:16px}.nav-links{display:none}}
+.hv-btn,.hv-lift,.hv-row,.hv-soc,.hv-tooth{transition:transform .2s ease,box-shadow .2s ease,filter .2s ease,background-color .2s ease}
+.hv-btn:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.hv-lift:hover{transform:translateY(-4px);box-shadow:0 0 0 1px rgba(77,134,255,.7) inset,0 14px 36px rgba(31,91,255,.45)!important}
+.hv-lift:hover pre{filter:brightness(1.35)}
+.hv-row:hover{background-color:#f5f7ff}.hv-row:hover h3{color:#012efb!important}
+.hv-soc:hover{background-color:#13245c!important;transform:translateX(4px)}
+.hv-tooth:hover{transform:translateY(-3px)}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.stg .rvi{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}.stg.in .rvi{opacity:1;transform:none}
+.tooth{transform:scaleY(0);transform-origin:top;transition:transform .7s cubic-bezier(.2,.8,.2,1)}.in .tooth{transform:scaleY(1)}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}.rv,.stg .rvi,.tooth{opacity:1!important;transform:none!important;transition:none!important}.hv-btn:hover,.hv-lift:hover,.hv-soc:hover,.hv-tooth:hover{transform:none}}
+@media (max-width:560px){.hdr-cta span{display:none}.hdr-cta{padding:0 14px!important}}

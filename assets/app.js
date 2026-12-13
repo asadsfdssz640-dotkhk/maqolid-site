@@ -383,7 +383,7 @@
           '<p style="margin: 0; font: 500 15px/1.45 Manrope, sans-serif; color: #d6e0ff">Kanalga qöşiling — birinçi bölib öqiysiz.</p>';
         selCard.innerHTML =
           (post && post.image ?
-            '<img src="' + esc(post.image) + '" alt="" aria-hidden="true" style="flex: none; width: 88px; height: 88px; border-radius: 16px; object-fit: cover; background: #050a1c">' :
+            '<img src="' + esc(post.image) + '" alt="" aria-hidden="true" style="flex: none; width: min(168px, 38%); aspect-ratio: 3 / 2; height: auto; border-radius: 12px; object-fit: contain; background: #050a1c">' :
             '<div aria-hidden="true" style="flex: none; width: 88px; height: 88px; border-radius: 16px; background-color: #050a1c; background-image: radial-gradient(circle at 50% 50%, rgba(1,46,251,0.9) 0%, rgba(1,46,251,0.25) 50%, rgba(5,10,28,0) 78%); display: grid; place-items: center">' +
             art(post ? post.rukn : sl.k, 79, 3, 3.6) + "</div>") +
           '<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">' +

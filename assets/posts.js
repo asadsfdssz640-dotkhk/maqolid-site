@@ -12,6 +12,7 @@
   text    — xatboshlar ro'yxati; bo'sh bo'lsa, maqola sahifasi Telegramga yo'naltiradi
 */
 window.MAQOLID_POSTS = [
+  { id: 2462, rukn: "science", title: "Qorong‘i materiyasi kam galaktikalar yonida massasi 70 foiz ko‘rinmas galaktika bor", time: "2026-12-13T22:02:00+05:00", image: "", source: "", sourceLabel: "", text: [] },
   {
     id: 2461,
     rukn: "tech",

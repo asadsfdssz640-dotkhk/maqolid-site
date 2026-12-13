@@ -36,7 +36,7 @@ window.MAQOLID_POSTS = [
     rukn: "tech",
     title: "GPT-6.3 Astra Chrome sinovlarining 90 foizida kod işga tuşirdi",
     time: "2026-12-13T16:12:00+05:00",
-    image: "",
+    image: "assets/img/2461.jpg",
     source: "https://deploymentsafety.openai.com/gpt-6-3-astra",
     sourceLabel: "kompaniya bayonoti",
     text: [

@@ -12,6 +12,20 @@
   text    — xatboşlar röyxati; böş bölsa, maqola sahifasi Telegramga yönaltiradi
 */
 window.MAQOLID_POSTS = [
+  {
+    id: 2463,
+    rukn: "tech",
+    title: "Sun’iy intellekt 1917-yilda çökkan Britaniya kemasining izini topişga yordam berdi",
+    time: "2026-12-13T22:34:00+05:00",
+    image: "assets/img/2463.jpg",
+    source: "https://github.com/byrohan/Vetamore",
+    sourceLabel: "tadqiqot repozitoriysi",
+    text: [
+      "Tadqiqotçi GPT-6.3 Astra modeli yordamida 1917-yil 7-fevralda Irlandiya yaqinida çökib ketgan SS Vedamore paroxodini izladi. Model kapitan Bull Rock va Fastnet mayoqlariga nisbatan körsatgan joylaşuvni 1917-yildagi Yer magnit maydonini hisobga olib qayta hisobladi.",
+      "Natija 608 ta örganilgan kema qoldiği bilan soliştirildi. 2021-yilda Irlandiya dengiz xaritaçilari qayd etgan nomsiz qoldiq uçala taqqoslaşda ham eng yaqin çiqdi. Uning ölçami 140×20 m, Vedamore’niki esa 136,6×14,6 m bölgan.",
+      "Hozirça bu eng ehtimoliy nomzod. Kemaning nomini aniq tasdiqlaş uçun qoldiqda aniqlovçi belgi yoki arxiv hujjati topilişi kerak."
+    ]
+  },
   { id: 2462, rukn: "science", title: "Qoronği materiyasi kam galaktikalar yonida massasi 70 foiz körinmas galaktika bor", time: "2026-12-13T22:02:00+05:00", image: "assets/img/2462.jpg", source: "", sourceLabel: "", text: [] },
   {
     id: 2461,

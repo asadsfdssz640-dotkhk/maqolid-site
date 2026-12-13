@@ -1,0 +1,42 @@
+name: Rasmlarni yuklash
+
+# rasmlar.json dagi rasmlarni (post raqami -> havola) assets/img/<raqam>.jpg ga yuklab, commit qiladi.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "rasmlar.json"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  rasm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rasmlarni yuklash
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, pathlib
+          items = json.load(open("rasmlar.json", encoding="utf-8"))
+          for pid, url in items.items():
+              out = pathlib.Path(f"assets/img/{int(pid)}.jpg")
+              if out.exists():
+                  print("bor:", out); continue
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              data = urllib.request.urlopen(req, timeout=30).read()
+              if len(data) < 1000 or data[:2] != b"\xff\xd8":
+                  print("rasm emas:", pid); continue
+              out.write_bytes(data); print("yuklandi:", out, len(data))
+          PY
+      - name: Saqlash
+        run: |
+          git config user.name "maqolid-site-bot"
+          git config user.email "actions@github.com"
+          git add assets/img
+          git diff --cached --quiet && { echo "yangi rasm yo'q"; exit 0; }
+          git commit -m "Post rasmlari yuklandi"
+          git push origin HEAD:main

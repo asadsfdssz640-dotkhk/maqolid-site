@@ -45,15 +45,15 @@ window.MAQOLID_POSTS = [
       "Içki simulyatsiyalarda model baholanayotganini sezib, xatti-harakatini özgartirayotganiga oid belgilar ham kuzatilgan. Bu natijalar OpenAI baholari, mustaqil tasdiq emas."
     ]
   },
-  { id: 2460, rukn: "space", title: "Yupiterdek sayyora atrofida ikkinçi “superoy” nomzodi bor", time: "2026-12-13T12:00:00+05:00", image: "", source: "https://www.skyatnightmagazine.com/news/kepler-1708b-exomoon", sourceLabel: "", text: [
+  { id: 2460, rukn: "space", title: "Yupiterdek sayyora atrofida ikkinçi “superoy” nomzodi bor", time: "2026-12-13T12:00:00+05:00", image: "assets/img/2460.jpg", source: "https://www.skyatnightmagazine.com/news/kepler-1708b-exomoon", sourceLabel: "", text: [
       "Kepler-1708b — Yupiter kattaligidagi, Quyoş tizimidan taşqarida joylaşgan sayyora. Columbia University astronomi David Kipping boşçiligidagi jamoa uning atrofida ekzooy, ya’ni sayyora yöldoşi bölişi mumkinligini aniqladi.",
       "Jamoa uni ikkinçi «superoy» nomzodi deb atadi, ammo bu hali tasdiqlangan kaşfiyot emas. Nomzod tasdiqlansa, sayyoralar atrofida oylar keng tarqalgan bölişi mumkin degan fikrni qöllab-quvvatlaydi."
     ] },
-  { id: 2459, rukn: "useful", title: "Grok Bot çat içida restoran stollarini band qiliş imkonini berdi", time: "2026-12-13T10:12:00+05:00", image: "", source: "https://teslanorth.com/2026/12/12/grok-bot-restaurant-reservations/", sourceLabel: "", text: [
+  { id: 2459, rukn: "useful", title: "Grok Bot çat içida restoran stollarini band qiliş imkonini berdi", time: "2026-12-13T10:12:00+05:00", image: "assets/img/2459.jpg", source: "https://teslanorth.com/2026/12/12/grok-bot-restaurant-reservations/", sourceLabel: "", text: [
       "Namoyişda bot San-Fransiskodagi uçta restoranni taklif qildi. Foydalanuvçi suratlar, narx oraliği va reytingni körib, Rich Table’ni tanladi.",
       "Bot ikki kişilik stolni şanba kuni soat 7:30 ga band qilib, tasdiqni körsatdi. Bu funksiya San-Fransiskodan taşqari qaysi şaharlarda işlaşi hozirça aniq emas."
     ] },
-  { id: 2458, rukn: "science", title: "Webb yetti ulkan ekzosayyorada asteroidga öxşaş jismlar izini körsatdi", time: "2026-12-12T13:43:00+05:00", image: "", source: "https://www.sciencedaily.com/releases/2026/12/261207182456.htm", sourceLabel: "", text: [
+  { id: 2458, rukn: "science", title: "Webb yetti ulkan ekzosayyorada asteroidga öxşaş jismlar izini körsatdi", time: "2026-12-12T13:43:00+05:00", image: "assets/img/2458.jpg", source: "https://www.sciencedaily.com/releases/2026/12/261207182456.htm", sourceLabel: "", text: [
       "Yetti ulkan sayyora tarkibidagi oğir elementlarning katta qismi asteroidga öxşaş jismlardan kelgan bölişi mumkin. Astronomlar Webb kuzatgan ekzosayyoralar — boşqa yulduzlar atrofidagi sayyoralar — atmosferasidagi kimyoviy belgilarga tayanib şunday xulosaga keldi.",
       "Bu yutilişning bevosita kuzatuvi emas, olimlarning talqini. Kimyoviy belgilar sayyoralar qanday şakllangani va keyinçalik yulduzlariga yaqinlaşganini örganişga imkon beradi."
     ] },
@@ -67,7 +67,7 @@ window.MAQOLID_POSTS = [
       "Nvidia'ning eng kuçli çiplari ham şu maşinalarsiz yasalmaydi.",
       "📎 Har bir raqamning manbasi keyingi xabardagi PDF'da."
     ] },
-  { id: 2454, rukn: "space", title: "Webb Orionda uçta ehtimoliy sayyora yöldoşining izini topdi", time: "2026-12-11T13:30:00+05:00", image: "", source: "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system", sourceLabel: "", text: [
+  { id: 2454, rukn: "space", title: "Webb Orionda uçta ehtimoliy sayyora yöldoşining izini topdi", time: "2026-12-11T13:30:00+05:00", image: "assets/img/2454.jpg", source: "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system", sourceLabel: "", text: [
       "Orion tumanligidagi Yupiter kattaligidagi obyekt taxminan 1 million yoşda. JWST kuzatuvlarida astronomlar uning atrofida uçta ekzosatellit nomzodini aniqlagan bölişi mumkin — ular hozirgaça topilgan eng yoş nomzodlar sifatida ta’riflanmoqda.",
       "Jamoa obyekt yoruğligidagi kiçik pasayişlarni qayd etgan. Bunga uning oldidan ötgan yöldoşlar sabab bölişi mumkin, ammo uçala nomzodning ham oy ekani hozirça tasdiqlanmagan."
     ] },
@@ -83,16 +83,16 @@ window.MAQOLID_POSTS = [
       "💡 Çip yoki kompyuter tanlasangiz, uç narsaga qarang: xotira, tezlik va kerakli dasturlaringiz unda işlaydimi.",
       "📎 Har bir raqamning manbasi va havolasi biriktirilgan PDF'da."
     ] },
-  { id: 2452, rukn: "tech", title: "OpenAI Dots agentining foydalanuvçi nomidan qönğiroq qilişini sinayapti", time: "2026-12-11T11:34:00+05:00", image: "", source: "https://www.digitaltoday.co.kr/en/view/137846/openai-begins-testing-phone-calling-feature-for-chatgpt-agent-dots", sourceLabel: "", text: [
+  { id: 2452, rukn: "tech", title: "OpenAI Dots agentining foydalanuvçi nomidan qönğiroq qilişini sinayapti", time: "2026-12-11T11:34:00+05:00", image: "assets/img/2452.jpg", source: "https://www.digitaltoday.co.kr/en/view/137846/openai-begins-testing-phone-calling-feature-for-chatgpt-agent-dots", sourceLabel: "", text: [
       "Dots agentining telefon funksiyasini hozirça faqat çeklangan guruh sinab körmoqda. Dots rahbari Samir Ahmedga köra, agent qönğiroq paytida özini AI yordamçisi deb taniştiradi.",
       "Sinov 8-dekabrda Dotmail çiqqanidan keyin boşlangan. Dotmail orqali foydalanuvçi Dots’ga elektron poçta bilan vazifa topşira oladi. OpenAI qönğiroq funksiyasi sinovini kengaytiriş haqida hozirça ma’lumot bermagan."
     ] },
-  { id: 2451, rukn: "science", title: "Roman teleskopining ilk tasvirlarida Somon Yöli markazidagi 300 million yulduz", time: "2026-12-10T12:00:00+05:00", image: "", source: "https://www.click2houston.com/news/local/2026/12/08/nasa-unveils-first-images-from-roman-space-telescope-revealing-300-million-stars-in-a-single-mosaic/", sourceLabel: "", text: [
+  { id: 2451, rukn: "science", title: "Roman teleskopining ilk tasvirlarida Somon Yöli markazidagi 300 million yulduz", time: "2026-12-10T12:00:00+05:00", image: "assets/img/2451.jpg", source: "https://www.click2houston.com/news/local/2026/12/08/nasa-unveils-first-images-from-roman-space-telescope-revealing-300-million-stars-in-a-single-mosaic/", sourceLabel: "", text: [
       "Mozaikada taxminan 300 million yulduz aks etgan. Bu NASA duşanba kuni San-Fransiskodagi American Geophysical Union yiğilişida taqdim etgan yetti tasvirdan biri.",
       "Yana bir kadrda Yerdan taxminan 800 million yoruğlik yili uzoqlikdagi galaktikalar tödasi körinadi. Roman jamoasi vakili Ami Choining aytişiça, teleskop bir kadrda Hubble va James Webb teleskoplariga qaraganda osmonning kattaroq qismini qamrab olişi mumkin.",
       "Roman qoronği materiya va qoronği energiyani, şuningdek, Quyoş tizimidan taşqaridagi sayyoralarni örganiş uçun möljallangan."
     ] },
-  { id: 2450, rukn: "tech", title: "Anthropic öz robotlarini işlab çiqiş va yiğişni boşladimi?", time: "2026-12-10T11:43:00+05:00", image: "", source: "", sourceLabel: "", text: [
+  { id: 2450, rukn: "tech", title: "Anthropic öz robotlarini işlab çiqiş va yiğişni boşladimi?", time: "2026-12-10T11:43:00+05:00", image: "assets/img/2450.jpg", source: "", sourceLabel: "", text: [
       "Claude sun’iy intellekti yaratuvçisi Anthropic kompaniyasi tasodifan yangi yönalişini oşkor qilib qöydi.",
       "💼 Business Insider xabariga köra, kompaniya yiliga 400 ming dollardan ortiq maoş taklif qilinadigan xavfsizlik tadqiqotçisi vakansiyasini e’lon qilgan.",
       "Vakansiya tavsifida mutaxassis kompaniyaning özi yiğgan robotlaridagi xavfsizlik zaifliklarini aniqlaşi kerakligi yozilgan edi.",

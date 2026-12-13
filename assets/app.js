@@ -382,8 +382,10 @@
           '<h3 style="margin: 0; font: 700 24px/1.25 Manrope, sans-serif; letter-spacing: -0.01em; color: #ffffff">' + (missedP ? "Bu vaqtda yangilik bölmadi." : "Bu yangilik " + pad(sl.h) + ":00 da çiqadi.") + "</h3>" +
           '<p style="margin: 0; font: 500 15px/1.45 Manrope, sans-serif; color: #d6e0ff">Kanalga qöşiling — birinçi bölib öqiysiz.</p>';
         selCard.innerHTML =
-          '<div aria-hidden="true" style="flex: none; width: 88px; height: 88px; border-radius: 16px; background-color: #050a1c; background-image: radial-gradient(circle at 50% 50%, rgba(1,46,251,0.9) 0%, rgba(1,46,251,0.25) 50%, rgba(5,10,28,0) 78%); display: grid; place-items: center">' +
-          art(post ? post.rukn : sl.k, 79, 3, 3.6) + "</div>" +
+          (post && post.image ?
+            '<img src="' + esc(post.image) + '" alt="" aria-hidden="true" style="flex: none; width: 88px; height: 88px; border-radius: 16px; object-fit: cover; background: #050a1c">' :
+            '<div aria-hidden="true" style="flex: none; width: 88px; height: 88px; border-radius: 16px; background-color: #050a1c; background-image: radial-gradient(circle at 50% 50%, rgba(1,46,251,0.9) 0%, rgba(1,46,251,0.25) 50%, rgba(5,10,28,0) 78%); display: grid; place-items: center">' +
+            art(post ? post.rukn : sl.k, 79, 3, 3.6) + "</div>") +
           '<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">' +
           '<span style="font: 600 12px/1.5 Manrope, sans-serif; letter-spacing: 0.22em; text-transform: uppercase; color: #d6e0ff">' +
           (post ? fmtTime(post.time) + " · " + esc(RUKN[post.rukn] || "") : pad(sl.h) + ":00 · " + RUKN[sl.k]) + "</span>" + inner + "</div>";

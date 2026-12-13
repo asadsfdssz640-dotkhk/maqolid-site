@@ -165,7 +165,8 @@
   function left(m) { var hh = Math.floor(m / 60), mm = m % 60; return (hh ? hh + " soat " : "") + mm + " daqiqa"; }
   function postUrl(p) { return "maqola.html?id=" + p.id; }
 
-  var POSTS = (window.MAQOLID_POSTS || []).slice().sort(function (a, b) { return new Date(b.time) - new Date(a.time); });
+  var POSTS = [];
+  function loadPosts() { POSTS = (window.MAQOLID_POSTS || []).slice().sort(function (a, b) { return new Date(b.time) - new Date(a.time); }); }
 
   var ICONS = {};
   Object.keys(ART).forEach(function (k) {
@@ -198,7 +199,7 @@
       '<time datetime="' + esc(p.time) + '" style="font: 600 13px/1.4 Manrope, sans-serif; color: #4a5068; font-variant-numeric: tabular-nums; white-space: nowrap">' + fmtDate(p.time) + "</time>" +
       "</div>" +
       '<h3 style="margin: 0; font: 700 20px/1.3 Manrope, sans-serif; letter-spacing: -0.01em; color: #0a0b12">' + esc(p.title) + "</h3>" +
-      '<a href="' + postUrl(p) + '" style="display: inline-flex; align-items: center; gap: 6px; font: 700 14px/1 Manrope, sans-serif; color: #012efb; text-decoration: none">O\'qish' + arrow(16) + "</a>" +
+      '<a href="' + postUrl(p) + '" style="display: inline-flex; align-items: center; gap: 6px; font: 700 14px/1 Manrope, sans-serif; color: #012efb; text-decoration: none">Öqish' + arrow(16) + "</a>" +
       "</div></li>";
   }
 
@@ -224,6 +225,7 @@
 
   // ---------- home page ----------
   function home() {
+    loadPosts();
     // digit key
     var KEY = [
       "..XXXXXXX..", ".XXXXXXXXX.", "XXX.....XXX", "XX.......XX", "XX.......XX", "XX.......XX",
@@ -265,7 +267,7 @@
     }
 
     // headline typing
-    var HA = "Yangilik ko'p.", HB = "Muhimi — 5 ta.";
+    var HA = "Yangilik köp.", HB = "Muhimi — 5 ta.";
     var hA = document.getElementById("hlA"), hB = document.getElementById("hlB"),
       rA = document.getElementById("hlRestA"), rB = document.getElementById("hlRestB"),
       cA = document.getElementById("caretA"), cB = document.getElementById("caretB"),
@@ -300,7 +302,7 @@
       if (list) {
         var rows = POSTS.filter(function (p) { return filter === "all" || p.rukn === filter; });
         list.innerHTML = rows.length ? rows.map(function (p, i) { return rowHTML(p, i === 0); }).join("") :
-          '<li style="padding: 32px 28px; font: 600 16px/1.4 Manrope, sans-serif; color: #4a5068">Bu ruknda hozircha yangilik yo\'q.</li>';
+          '<li style="padding: 32px 28px; font: 600 16px/1.4 Manrope, sans-serif; color: #4a5068">Bu ruknda hozirça yangilik yöq.</li>';
       }
       reveal();
     }
@@ -354,14 +356,14 @@
       if (prog) prog.textContent = done + " / 5";
       if (stat) {
         var s = st.next >= 0 ? SLOTS[st.next] : null;
-        stat.textContent = !s ? (done === 5 ? "Bugungi kalit to'liq. Ertaga 10:00 da yangi kun boshlanadi." : "Bugungi yangiliklar tugadi. Ertaga 10:00 da yangi kun boshlanadi.") :
+        stat.textContent = !s ? (done === 5 ? "Bugungi kalit töliq. Ertaga 10:00 da yangi kun boşlanadi." : "Bugungi yangiliklar tugadi. Ertaga 10:00 da yangi kun boşlanadi.") :
           (st.mins >= s.h * 60 ? "Hozir " + pad(s.h) + ":00 yangiligi kutilmoqda." : "Keyingi yangilik " + pad(s.h) + ":00 da — " + left(s.h * 60 - st.mins) + " qoldi.");
       }
       if (teethBox) {
         teethBox.innerHTML = SLOTS.map(function (s, i) {
           var p = st.bySlot[i], isNext = i === st.next, missed = !p && !isNext && st.mins >= s.end * 60;
           var fill = p ? "#ffffff" : (isNext ? "transparent" : (missed ? "#2a55ff" : "#3a63ff"));
-          var status = p ? "Chiqdi" : (isNext ? (st.mins >= s.h * 60 ? "Kutilmoqda" : left(s.h * 60 - st.mins) + " qoldi") : (missed ? "Yangilik bo'lmadi" : "Kutilmoqda"));
+          var status = p ? "Çiqdi" : (isNext ? (st.mins >= s.h * 60 ? "Kutilmoqda" : left(s.h * 60 - st.mins) + " qoldi") : (missed ? "Yangilik bölmadi" : "Kutilmoqda"));
           var stColor = p ? "#ffffff" : (isNext ? "#a8d8ff" : "#d6e0ff");
           return '<button type="button" class="hv-tooth" data-i="' + i + '" aria-pressed="' + (i === picked) + '" style="display: flex; flex-direction: column; align-items: stretch; gap: 8px; padding: 0 0 8px; border: 0; background: transparent; color: #ffffff; cursor: pointer; text-align: left; font-family: Manrope, sans-serif">' +
             '<span class="tooth' + (isNext ? " pulse" : "") + '" style="transition-delay: ' + (0.2 + i * 0.14).toFixed(2) + "s; display: block; height: " + s.th + "px; background: " + fill + "; border: " + (isNext ? "3px dashed #ffffff" : "0") + '; border-top: 0"></span>' +
@@ -376,9 +378,9 @@
         var isNextP = picked === st.next, missedP = !post && !isNextP && st.mins >= sl.end * 60;
         var inner = post ?
           '<h3 style="margin: 0; font: 700 24px/1.25 Manrope, sans-serif; letter-spacing: -0.01em; color: #ffffff">' + esc(post.title) + "</h3>" +
-          '<a href="' + postUrl(post) + '" class="hv-btn" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 4px; font: 800 14px/1 Manrope, sans-serif; letter-spacing: 0.03em; text-transform: uppercase; color: #ffffff; text-decoration: none">O\'qish' + arrow(18) + "</a>" :
-          '<h3 style="margin: 0; font: 700 24px/1.25 Manrope, sans-serif; letter-spacing: -0.01em; color: #ffffff">' + (missedP ? "Bu vaqtda yangilik bo'lmadi." : "Bu yangilik " + pad(sl.h) + ":00 da chiqadi.") + "</h3>" +
-          '<p style="margin: 0; font: 500 15px/1.45 Manrope, sans-serif; color: #d6e0ff">Kanalga qo\'shiling — birinchi bo\'lib o\'qiysiz.</p>';
+          '<a href="' + postUrl(post) + '" class="hv-btn" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 4px; font: 800 14px/1 Manrope, sans-serif; letter-spacing: 0.03em; text-transform: uppercase; color: #ffffff; text-decoration: none">Öqish' + arrow(18) + "</a>" :
+          '<h3 style="margin: 0; font: 700 24px/1.25 Manrope, sans-serif; letter-spacing: -0.01em; color: #ffffff">' + (missedP ? "Bu vaqtda yangilik bölmadi." : "Bu yangilik " + pad(sl.h) + ":00 da çiqadi.") + "</h3>" +
+          '<p style="margin: 0; font: 500 15px/1.45 Manrope, sans-serif; color: #d6e0ff">Kanalga qöşiling — birinçi bölib öqiysiz.</p>';
         selCard.innerHTML =
           '<div aria-hidden="true" style="flex: none; width: 88px; height: 88px; border-radius: 16px; background-color: #050a1c; background-image: radial-gradient(circle at 50% 50%, rgba(1,46,251,0.9) 0%, rgba(1,46,251,0.25) 50%, rgba(5,10,28,0) 78%); display: grid; place-items: center">' +
           art(post ? post.rukn : sl.k, 79, 3, 3.6) + "</div>" +
@@ -418,11 +420,12 @@
 
   // ---------- article page ----------
   var AD = "<div style=\"display: flex; flex-direction: column; gap: 10px; margin-top: 8px\">\n<p style=\"margin: 0; font: 600 11px/1.5 Manrope, sans-serif; letter-spacing: 0.22em; text-transform: uppercase; color: #4a5068\">Reklama</p>\n<div style=\"width: 100%; aspect-ratio: 728 / 90; min-height: 80px; border-radius: 16px; background: #f4f5f8; box-shadow: inset 0 0 0 1.5px #d9ddea; display: grid; place-items: center; font: 700 15px/1.3 Manrope, sans-serif; color: #4a5068\">Reklama joyi · 728×90</div>\n</div>";
-  var CTA = "<div class=\"rv\" data-rv=\"acta\" style=\"margin-top: 16px; border-radius: 28px; background: #012efb; color: #ffffff; padding: 36px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px\">\n<div style=\"display: flex; flex-direction: column; gap: 8px; min-width: 0; max-width: 420px\">\n<p style=\"margin: 0; font: 600 12px/1.5 Manrope, sans-serif; letter-spacing: 0.22em; text-transform: uppercase; color: #d6e0ff\">MAQOLID Telegramda</p>\n<p style=\"margin: 0; font: 800 28px/1.15 Manrope, sans-serif; letter-spacing: -0.02em; color: #ffffff\">Bunday yangiliklarni <span style=\"color: #a8d8ff\">birinchi bo'lib o'qing.</span></p>\n</div>\n<a href=\"https://t.me/MAQOLID\" class=\"hv-btn\" style=\"display: inline-flex; align-items: center; gap: 14px; height: 56px; padding: 0 22px; border-radius: 999px; background: #ffffff; color: #012efb; font: 800 15px/1 Manrope, sans-serif; letter-spacing: 0.03em; text-transform: uppercase; text-decoration: none; white-space: nowrap\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21.2 4.1 3.3 11c-.9.4-.8 1.6.1 1.9l4.3 1.4 1.7 5.2c.3.8 1.3 1 1.9.4l2.4-2.4 4.5 3.3c.7.5 1.7.1 1.9-.7l2.6-13.6c.2-1-.7-1.8-1.5-1.4Z\"></path><path d=\"m7.7 14.3 9.8-6.8\"></path></svg><span>Kanalga qo'shiling</span></a>\n</div>";
+  var CTA = "<div class=\"rv\" data-rv=\"acta\" style=\"margin-top: 16px; border-radius: 28px; background: #012efb; color: #ffffff; padding: 36px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px\">\n<div style=\"display: flex; flex-direction: column; gap: 8px; min-width: 0; max-width: 420px\">\n<p style=\"margin: 0; font: 600 12px/1.5 Manrope, sans-serif; letter-spacing: 0.22em; text-transform: uppercase; color: #d6e0ff\">MAQOLID Telegramda</p>\n<p style=\"margin: 0; font: 800 28px/1.15 Manrope, sans-serif; letter-spacing: -0.02em; color: #ffffff\">Bunday yangiliklarni <span style=\"color: #a8d8ff\">birinçi bölib öqing.</span></p>\n</div>\n<a href=\"https://t.me/MAQOLID\" class=\"hv-btn\" style=\"display: inline-flex; align-items: center; gap: 14px; height: 56px; padding: 0 22px; border-radius: 999px; background: #ffffff; color: #012efb; font: 800 15px/1 Manrope, sans-serif; letter-spacing: 0.03em; text-transform: uppercase; text-decoration: none; white-space: nowrap\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21.2 4.1 3.3 11c-.9.4-.8 1.6.1 1.9l4.3 1.4 1.7 5.2c.3.8 1.3 1 1.9.4l2.4-2.4 4.5 3.3c.7.5 1.7.1 1.9-.7l2.6-13.6c.2-1-.7-1.8-1.5-1.4Z\"></path><path d=\"m7.7 14.3 9.8-6.8\"></path></svg><span>Kanalga qöşiling</span></a>\n</div>";
   var TG_SVG = "<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21.2 4.1 3.3 11c-.9.4-.8 1.6.1 1.9l4.3 1.4 1.7 5.2c.3.8 1.3 1 1.9.4l2.4-2.4 4.5 3.3c.7.5 1.7.1 1.9-.7l2.6-13.6c.2-1-.7-1.8-1.5-1.4Z\"></path><path d=\"m7.7 14.3 9.8-6.8\"></path></svg>";
   var LINK_SVG = "<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1 M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1\"></path></svg>";
 
   function article() {
+    loadPosts();
     var id = +(new URLSearchParams(location.search).get("id") || 0);
     var p = null;
     for (var i = 0; i < POSTS.length; i++) if (POSTS[i].id === id) p = POSTS[i];
@@ -435,22 +438,22 @@
     var text = (p.text && p.text.length) ?
       '<div style="display: flex; flex-direction: column; gap: 20px">' + p.text.map(function (t) { return '<p style="' + bodyP + '">' + esc(t) + "</p>"; }).join("") + "</div>" :
       '<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 24px; border-radius: 16px; background: #f4f5f8">' +
-      '<p style="' + bodyP + '">Bu yangilikning to\'liq matni MAQOLID Telegram kanalida.</p>' +
-      '<a href="' + TG + p.id + '" class="hv-btn" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px; border-radius: 999px; background: #012efb; color: #ffffff; text-decoration: none; font: 700 14px/1 Manrope, sans-serif">' + TG_SVG + "<span>Telegramda o'qish</span></a></div>";
+      '<p style="' + bodyP + '">Bu yangilikning töliq matni MAQOLID Telegram kanalida.</p>' +
+      '<a href="' + TG + p.id + '" class="hv-btn" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px; border-radius: 999px; background: #012efb; color: #ffffff; text-decoration: none; font: 700 14px/1 Manrope, sans-serif">' + TG_SVG + "<span>Telegramda öqish</span></a></div>";
     var source = p.source ?
       '<a href="' + esc(p.source) + '" rel="noopener" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 12px; background: #f4f5f8; color: #012efb; text-decoration: none; font: 700 15px/1.3 Manrope, sans-serif">' +
       LINK_SVG + "<span>Manba" + (p.sourceLabel ? " · " + esc(p.sourceLabel) : "") + "</span></a>" : "";
     var share = encodeURIComponent(location.href);
     box.innerHTML =
-      '<nav aria-label="Yo\'l" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font: 600 14px/1.4 Manrope, sans-serif; color: #4a5068">' +
-      '<a href="index.html" style="color: #4a5068; text-decoration: none">Bosh sahifa</a><span aria-hidden="true">/</span><span style="color: #012efb">' + esc(RUKN[p.rukn] || "") + "</span></nav>" +
+      '<nav aria-label="Yöl" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font: 600 14px/1.4 Manrope, sans-serif; color: #4a5068">' +
+      '<a href="index.html" style="color: #4a5068; text-decoration: none">Boş sahifa</a><span aria-hidden="true">/</span><span style="color: #012efb">' + esc(RUKN[p.rukn] || "") + "</span></nav>" +
       '<div style="display: flex; flex-direction: column; gap: 16px">' +
       '<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px"><span style="' + caption + '; color: #012efb">' + esc(RUKN[p.rukn] || "") + "</span>" +
       '<time datetime="' + esc(p.time) + '" style="font: 600 14px/1.4 Manrope, sans-serif; color: #4a5068; font-variant-numeric: tabular-nums">' + fmtDate(p.time) + "</time></div>" +
       '<h1 style="margin: 0; font: 800 44px/1.1 Manrope, sans-serif; letter-spacing: -0.03em; color: #0a0b12; text-wrap: balance">' + esc(p.title) + "</h1></div>" +
       picture(p, 28) + text + source +
       '<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-top: 20px; border-top: 1px solid #d9ddea">' +
-      '<span style="' + caption + '; color: #4a5068">Ulashish</span>' +
+      '<span style="' + caption + '; color: #4a5068">Ulaşiş</span>' +
       '<a class="hv-btn" href="https://t.me/share/url?url=' + share + '" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px; border-radius: 999px; background: #012efb; color: #ffffff; text-decoration: none; font: 700 14px/1 Manrope, sans-serif">' + TG_SVG + "<span>Telegram</span></a>" +
       '<button type="button" class="hv-btn" id="copyLink" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: #ffffff; box-shadow: inset 0 0 0 1.5px #d9ddea; color: #0a0b12; cursor: pointer; font: 700 14px/1 Manrope, sans-serif">' + LINK_SVG + '<span id="copyLabel">Havolani nusxalash</span></button></div>' +
       AD + CTA;

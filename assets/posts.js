@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2465,
+    rukn: "tech",
+    title: "Anthropic 490 ming kişidan söradi: köpçilik AIʼni özi uçun foydali deb biladi",
+    time: "2026-12-14T11:31:00+05:00",
+    image: "assets/img/2465.jpg",
+    source: "https://institute.anthropic.com/your-thoughts-on-ai/",
+    sourceLabel: "kompaniya tadqiqoti",
+    text: [
+      "Anthropic sunʼiy intellekt haqida 490 074 kişi bilan ötkazilgan suhbatlar natijasini eʼlon qildi. Suhbatlar 2026-yil oktabrda Claude foydalanuvçilari bilan ötkazilgan, şuning uçun natija butun aholining fikri emas.",
+      "Öz moliyaviy ahvoli özgargani haqida gapirganlarning 76 foizi AI taʼsirini ijobiy baholagan. Biroq boşqa odamlar haqidagi hikoyalarning 80 foizdan ortiği salbiy bölgan.",
+      "Odamlar iş, insoniy munosabatlar va sanʼatni AI taʼsiridan himoya qilmoqçi, taʼlim, iş jarayonlari va davlat xizmatlarini esa AI yordamida özgartirişni xohlaydi. Anthropic 187 098 iştirokçining töliq suhbatlarini oçiq eʼlon qildi."
+    ]
+  },
+  {
     id: 2464,
     rukn: "tech",
     title: "LG robotlar uçun yuz ifodasi özgaradigan ekranini körsatmoqçi",

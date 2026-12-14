@@ -186,12 +186,12 @@
   }
   function picture(p, radius) {
     if (p.image) {
-      return '<img src="' + esc(p.image) + '" alt="" loading="lazy" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: ' + radius + 'px; background: #e8ebf3">';
+      return '<img src="' + esc(p.image) + '" alt="" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: ' + radius + 'px; background: #e8ebf3">';
     }
-    return '<div aria-hidden="true" style="width: 100%; aspect-ratio: 16 / 9; border-radius: ' + radius + 'px; background: #e8ebf3"></div>';
+    return '<div aria-hidden="true" style="width: 100%; aspect-ratio: 3 / 2; border-radius: ' + radius + 'px; display: grid; place-items: center; background: radial-gradient(circle at 50% 45%, #1f5bff, #012efb 55%, #0a1b8a); font: 800 22px/1 Manrope, sans-serif; color: #fff"><span>maqolid<b style="color: #9ec0ff">.</b></span></div>';
   }
   function rowHTML(p, first) {
-    return '<li class="news-row hv-row rv" data-rv="n' + p.id + '" style="border-top: ' + (first ? "0" : "1px solid #d9ddea") + '">' +
+    return '<li class="news-row hv-row rv" onclick="location.href=\'' + postUrl(p) + '\'" data-rv="n' + p.id + '" style="border-top: ' + (first ? "0" : "1px solid #d9ddea") + '">' +
       picture(p, 12) +
       '<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0">' +
       '<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px">' +
@@ -300,7 +300,7 @@
         }).join("");
       }
       if (list) {
-        var rows = POSTS.filter(function (p) { return filter === "all" || p.rukn === filter; }).slice(0, 10);
+        var rows = POSTS.filter(function (p, i) { return filter === "all" ? i > 0 : p.rukn === filter; }).slice(0, 10);
         list.innerHTML = rows.length ? rows.map(function (p, i) { return rowHTML(p, i === 0); }).join("") :
           '<li style="padding: 32px 28px; font: 600 16px/1.4 Manrope, sans-serif; color: #4a5068">Bu ruknda hozirça yangilik yöq.</li>';
       }
@@ -385,7 +385,7 @@
           '<p style="margin: 0; font: 500 15px/1.45 Manrope, sans-serif; color: #d6e0ff">Kanalga qöşiling — birinçi bölib öqiysiz.</p>';
         selCard.innerHTML =
           (post && post.image ?
-            '<img src="' + esc(post.image) + '" alt="" aria-hidden="true" style="flex: none; width: min(168px, 38%); aspect-ratio: 3 / 2; height: auto; border-radius: 12px; object-fit: contain; background: #050a1c">' :
+            '<img src="' + esc(post.image) + '" alt="" aria-hidden="true" style="flex: none; width: min(340px, 46%); aspect-ratio: 16 / 9; height: auto; border-radius: 12px; object-fit: cover; background: #050a1c">' :
             '<div aria-hidden="true" style="flex: none; width: 88px; height: 88px; border-radius: 16px; background-color: #050a1c; background-image: radial-gradient(circle at 50% 50%, rgba(1,46,251,0.9) 0%, rgba(1,46,251,0.25) 50%, rgba(5,10,28,0) 78%); display: grid; place-items: center">' +
             art(post ? post.rukn : sl.k, 79, 3, 3.6) + "</div>") +
           '<div style="display: flex; flex-direction: column; gap: 8px; min-width: 0">' +
@@ -535,4 +535,31 @@
   }
 
   window.MAQOLID = { home: home, article: article, all: allNews };
+})();
+
+// ---- Bosh ekran: sönggi post; Videolavhalar: sayt içida öynatiş ----
+(function () {
+  var M = window.MAQOLID = window.MAQOLID || {};
+  M.latest = function () {
+    var P = window.MAQOLID_POSTS || [], p = P[0], box = document.getElementById("latestBox");
+    if (!p || !box) return;
+    var RU = { tech: "Texnologiya", space: "Kosmos", useful: "Foydali", fun: "Kun qiziqarlisi", science: "Fan" };
+    var OY = ["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktabr","noyabr","dekabr"];
+    var t = p.time || "", when = t ? +t.slice(8,10) + "-" + OY[+t.slice(5,7)-1] + ", " + t.slice(11,16) : "";
+    var lead = (p.text && p.text[0]) || ""; if (lead.length > 230) lead = lead.slice(0, lead.lastIndexOf(" ", 220)) + "…";
+    var e = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); };
+    box.innerHTML = '<div style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start; min-width: 0">' +
+      '<p style="margin: 0; font: 600 12px/1.6 Manrope, sans-serif; letter-spacing: 0.22em; text-transform: uppercase; color: #a9b3d6"><span style="color: #f4f6ff; border-bottom: 2px solid #4d86ff; padding-bottom: 3px">' + (RU[p.rukn] || "") + '</span> · ' + when + ' · <span style="color: #19c2ff">Sönggi yangilik</span></p>' +
+      '<h1 style="margin: 0; font: 800 clamp(30px, 3.8vw, 52px)/1.1 Manrope, sans-serif; letter-spacing: -0.02em; color: #f4f6ff">' + e(p.title) + '</h1>' +
+      (lead ? '<p style="margin: 0; font: 400 19px/1.55 Manrope, sans-serif; color: #c8d0ee">' + e(lead) + '</p>' : '') +
+      '<a href="maqola.html?id=' + p.id + '" class="hv-btn" style="display: inline-flex; align-items: center; gap: 12px; height: 56px; padding: 0 24px; border-radius: 999px; background: #1f5bff; color: #fff; box-shadow: 0 10px 36px rgba(31,91,255,0.55); font: 800 15px/1 Manrope, sans-serif; letter-spacing: 0.03em; text-transform: uppercase; text-decoration: none">Öqiş ⟶</a></div>' +
+      '<a class="latest-media" href="maqola.html?id=' + p.id + '">' + (p.image ? '<img class="latest-img" src="' + e(p.image) + '" alt="">' : '<div class="latest-ph"><span style="font: 800 40px/1 Manrope, sans-serif; color: #fff">maqolid<b style="color:#9ec0ff">.</b></span></div>') + '</a>';
+  };
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest("a.vbox[data-yt]");
+    if (!a || a.classList.contains("on")) return;
+    ev.preventDefault();
+    a.classList.add("on");
+    a.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + a.getAttribute("data-yt") + '?autoplay=1&rel=0" title="YouTube video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  });
 })();

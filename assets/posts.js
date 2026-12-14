@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2464,
+    rukn: "tech",
+    title: "LG robotlar uçun yuz ifodasi özgaradigan ekranini körsatmoqçi",
+    time: "2026-12-14T10:00:00+05:00",
+    image: "",
+    source: "https://www.digitaltrends.com/computing/lgs-robot-face-screen-wants-to-fix-the-creepiest-part-of-humanoid-robots/",
+    sourceLabel: "",
+    text: [
+      "LG Display 2027-yil 6–9-yanvar kunlari Las-Vegasda bölib ötadigan CES körgazmasida «Real-Face Display» ekranini namoyiş qilmoqçi. Bu ekran robotning yuzi vazifasini bajaradi.",
+      "Kompaniyaning aytişiça, yuz ifodalari qöşimça mexanik qismlarsiz, dastur orqali özgaradi. Ekran nigoh yönalişini kuzatişi va matn körsatiş uçun aniqroq rejimga öta olişi mumkin.",
+      "Bu imkoniyatlar hozirça mustaqil sinovdan ötkazilmagan."
+    ]
+  },
+  {
     id: 2463,
     rukn: "tech",
     title: "Sun’iy intellekt 1917-yilda çökkan Britaniya kemasining izini topişga yordam berdi",

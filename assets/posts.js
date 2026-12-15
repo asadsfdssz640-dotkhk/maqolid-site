@@ -13,6 +13,19 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2474,
+    rukn: "fun",
+    title: "Britaniya Metaʼdan raqib AI agentlarini WhatsAppʼga qaytarişni talab qildi",
+    time: "2026-12-15T18:05:00+05:00",
+    image: "assets/img/2474.jpg",
+    source: "https://cryptobriefing.com/cma-orders-meta-whatsapp-rival-ai-agents/",
+    sourceLabel: "",
+    text: [
+      "Meta özining Muse agentini WhatsAppʼga qöşgan paytda raqobatçilarning kirişini çeklagan bölişi mumkin. Buyuk Britaniyaning raqobat boşqarmasi şu holatni tekşirmoqda.",
+      "Boşqarma Metaʼdan raqib AI agentlarining WhatsAppʼga kirişini avvalgi şartlarda tiklaşni talab qildi. Bu vaqtinçalik çora: Meta qonunni buzgani haqida hozirça yakuniy xulosa yöq."
+    ]
+  },
+  {
     id: 2473,
     rukn: "useful",
     title: "Claude iPhone va iPad boş ekrani uçun maxsus vidjetlar yaratadi",

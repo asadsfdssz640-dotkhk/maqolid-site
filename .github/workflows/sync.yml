@@ -1,0 +1,54 @@
+name: Telegramdan saytga
+
+# @MAQOLID kanalidagi yangi postlarni saytga avtomatik qöşadi (matn, rasm, yangi alifbo).
+# Faqat yangi postlar qöşiladi; mavjud postlar özgarmaydi.
+on:
+  workflow_dispatch:
+    inputs:
+      rejim:
+        description: "run = qöşiş, dry-run = faqat körsatiş, check = saytdagi postlar bilan solişTiriş"
+        required: false
+        default: "run"
+        type: choice
+        options: ["run", "dry-run", "check"]
+      oraliq:
+        description: "check uçun post raqamlari (masalan 2463-2473)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maqolid-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kutubxona
+        run: pip install --quiet beautifulsoup4
+      - name: Telegramdan öqiş
+        run: |
+          REJIM="${{ github.event.inputs.rejim || 'run' }}"
+          case "$REJIM" in
+            check)   python tools/sync_telegram.py --check "${{ github.event.inputs.oraliq }}" ;;
+            dry-run) python tools/sync_telegram.py --dry-run ;;
+            *)       python tools/sync_telegram.py ;;
+          esac
+      - name: Saqlaş
+        if: ${{ (github.event.inputs.rejim || 'run') == 'run' }}
+        run: |
+          git config user.name "maqolid-site-bot"
+          git config user.email "actions@github.com"
+          git add assets/posts.js assets/img
+          git diff --cached --quiet && { echo "yangi post yöq"; exit 0; }
+          git commit -m "Avto: Telegramdan yangi postlar"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -1,0 +1,35 @@
+# Alifbosi özgartirilmaydigan nomlar (har qatorda bitta). Katta-kiçik harf muhim.
+# Içida bir nechta bosh harf bor sözlar (WhatsApp, iPhone, ChatGPT) avtomatik himoyalanadi.
+ChatGPT
+WhatsApp
+iPhone
+iPad
+YouTube
+TikTok
+OpenAI
+DeepSeek
+Chrome
+Chromebook
+ChromeOS
+Shopify
+Sharp
+Shazam
+Shield
+Shell
+Chandra
+Chase
+Charge
+Chat
+Chip
+Chips
+Church
+Chicago
+Dutch
+Microsoft
+Twitch
+Snapchat
+Pinterest
+Bloomberg
+Washington
+English
+Bosch

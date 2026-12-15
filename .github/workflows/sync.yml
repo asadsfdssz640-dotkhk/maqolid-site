@@ -3,6 +3,8 @@ name: Telegramdan saytga
 # @MAQOLID kanalidagi yangi postlarni saytga avtomatik qöşadi (matn, rasm, yangi alifbo).
 # Faqat yangi postlar qöşiladi; mavjud postlar özgarmaydi.
 on:
+  schedule:
+    - cron: "17 * * * *"   # har soatda (Toshkent vaqti bilan :17 da)
   workflow_dispatch:
     inputs:
       rejim:

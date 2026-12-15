@@ -13,6 +13,103 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2473,
+    rukn: "useful",
+    title: "Claude iPhone va iPad boş ekrani uçun maxsus vidjetlar yaratadi",
+    time: "2026-12-15T14:07:00+05:00",
+    image: "assets/img/2473.jpg",
+    source: "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/",
+    sourceLabel: "",
+    text: [
+      "Kerakli vidjetni matnda tasvirlaysiz, Claude esa uni yaratadi. Masalan, navbatdagi uçraşuv va unga qöşiliş tugmasini körsatadigan vidjet söraşingiz mumkin.",
+      "Vidjet Claudeʼga ulangan ilovalar yoki siz ruxsat bergan veb-saytlardan maʼlumot oladi. Anthropic aytişiça, u ilova yopiq bölsa ham odatda har 15–60 daqiqada yangilanadi. Yaratiş sörovlari Claudeʼdan foydalaniş limitiga kiradi."
+    ]
+  },
+  {
+    id: 2472,
+    rukn: "space",
+    title: "Sayyora izlagan teleskop 28 yoruğlik yili narida uç yulduzni topdi",
+    time: "2026-12-15T12:00:00+05:00",
+    image: "assets/img/2472.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+    sourceLabel: "",
+    text: [
+      "Qizil mitti yulduz tezligidagi özgariş kutilganidan 1000 martadan ham katta çiqdi. Sayyora izlayotgan astronomlar şu izdan borib, Yerdan 28 yoruğlik yili uzoqdagi Welopōʻai tizimida uç yulduz borligini topdi.",
+      "Tizimda qizil mitti va ikkita oq mitti — sovib borayotgan yulduz yadrosi bor. Gavayidagi teleskopda boşlangan kuzatuvlar bir neça yil davom etdi. Yulduzlarning bunday joylaşuvi ularning qanday rivojlanişi haqidagi hozirgi qaraşlarga siğmayapti."
+    ]
+  },
+  {
+    id: 2471,
+    rukn: "tech",
+    title: "ChatGPT endi Macʼda kursorni boşqarib, ilovalar bilan işlay oladi",
+    time: "2026-12-15T10:07:00+05:00",
+    image: "assets/img/2471.jpg",
+    source: "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    sourceLabel: "",
+    text: [
+      "Skydive orqali ChatGPT ovozli yoki matnli körsatmaga qarab ekranni jonli köradi, bosadi va yozadi. Foydalanuvçi har bir qadamni kuzatib, istalgan payt boşqaruvni öz qöliga olişi mumkin.",
+      "Oldingi funksiya har harakatdan keyin yangi skrinşot olardi. OpenAI sinoviga köra, Skydiveʼda iş stolidagi vazifa örtaça 11 daqiqa örniga taxminan 2 daqiqa olgan."
+    ]
+  },
+  {
+    id: 2470,
+    rukn: "science",
+    title: "Oaxu atrofidagi 554 soatlik videoda 489 ta akula va skat körindi",
+    time: "2026-12-14T22:03:00+05:00",
+    image: "assets/img/2470.jpg",
+    source: "https://www.discoverwildlife.com/animal-facts/marine-animals/sharks-and-rays-survey-hawaii",
+    sourceLabel: "",
+    text: [
+      "2023–2024-yillarda olingan tasvirlarda skatlar barça kuzatuvlarning deyarli yarmini taşkil qildi. Eng köp uçragan tur Gavayi qönğir skati böldi.",
+      "Gavayi universiteti tadqiqotçilari orol atrofidagi 283 nuqtada dengiz tubiga öljali kameralar qöydi. Ular 8–106 metr çuqurlikda 9 tur akula va 3 tur skatni qayd etdi.",
+      "Şarqiy qirğoqda yoş qumbar akulalar köp uçradi. Olimlar bu joy ularning ösişi uçun muhim hudud bölişi mumkin, deb hisoblaydi. Kuzatuvlar 2022-yilda akulalarni ovlaş taqiqlangandan keyingi özgarişlarni soliştiriş uçun boşlanğiç maʼlumot beradi."
+    ]
+  },
+  {
+    id: 2469,
+    rukn: "useful",
+    title: "i7 har doim ham i5 dan tez emas",
+    time: "2026-12-14T19:36:00+05:00",
+    image: "",
+    source: "",
+    sourceLabel: "",
+    text: [
+      "OLXʼda noutbuk eʼlonlarining aksariyati «i7» bilan boşlanadi. Lekin protsessor nomidagi eng muhim narsa — «i7» emas.",
+      "Videoda Core i7-13700H nomini bölakma-bölak oçamiz:",
+      "— i7 — daraja",
+      "— 13 — avlod (eng muhim raqam)",
+      "— 700 — örni",
+      "— H — eng katta sir: oxirgi harf",
+      "Oxirida 2017-yilgi i7 bilan 2023-yilgi i5 ni soliştiramiz: oğir işda i5 kamida 3 baravar tez."
+    ]
+  },
+  {
+    id: 2468,
+    rukn: "useful",
+    title: "Metaʼning Instagram, WhatsApp va Facebook xizmatlarida keng uziliş yuz berdi",
+    time: "2026-12-14T14:05:00+05:00",
+    image: "",
+    source: "https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage",
+    sourceLabel: "",
+    text: [
+      "Duşanba kuni ertalab dunyoning bir qança mamlakatlarida Instagram tasmasi yuklanmadi, WhatsAppʼda esa xabar va media fayllarni yuborib bölmadi. Facebookʼda akkauntga kiriş va post joylaş ham qiyinlaşdi.",
+      "Downdetector maʼlumotiga köra, dastlabki yarim soatda AQŞning özida 34 630 dan ortiq kişi Instagramʼdagi muammo haqida xabar bergan. Uziliş sababi va xizmatlar qaçon tiklanişi aytilmagan."
+    ]
+  },
+  {
+    id: 2466,
+    rukn: "space",
+    title: "Webb supernova qoldiqlarida yoş neytron yulduz borligiga dalil topdi",
+    time: "2026-12-14T12:02:00+05:00",
+    image: "assets/img/2466.jpg",
+    source: "https://economictimes.indiatimes.com/science/nasas-james-webb-telescope-finds-evidence-of-a-neutron-star-hidden-inside-the-remains-of-a-supernova-explosion-that-lit-up-earths-skies-in-1987/articleshow/136662509.cms?from=mdr",
+    sourceLabel: "",
+    text: [
+      "Qoldiqlar markazida kuçli ionlaşgan argon nurlanişi aniqlandi. Olimlar buni u yerda ixçam obyekt — ehtimol, yoş neytron yulduz borligiga dalil sifatida talqin qilmoqda.",
+      "SN 1987A Yerdan 160 ming yoruğlik yili uzoqda joylaşgan va qariyb tört ön yil avval kuzatilgan supernovadir. Webb yulduzning özini bevosita körmadi, ammo argon nurlanişi neytron yulduz borligi haqidagi avvalgi taxminni kuçaytirdi."
+    ]
+  },
+  {
     id: 2465,
     rukn: "tech",
     title: "Anthropic 490 ming kişidan söradi: köpçilik AIʼni özi uçun foydali deb biladi",
@@ -31,7 +128,7 @@ window.MAQOLID_POSTS = [
     rukn: "tech",
     title: "LG robotlar uçun yuz ifodasi özgaradigan ekranini körsatmoqçi",
     time: "2026-12-14T10:00:00+05:00",
-    image: "",
+    image: "assets/img/2464.jpg",
     source: "https://www.digitaltrends.com/computing/lgs-robot-face-screen-wants-to-fix-the-creepiest-part-of-humanoid-robots/",
     sourceLabel: "",
     text: [

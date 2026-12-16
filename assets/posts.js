@@ -13,6 +13,76 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2489,
+    rukn: "fun",
+    title: "Fakt-çek: \"F1 şiftda yura oladimi va uni kim loyihalaydi?",
+    time: "2026-12-16T19:46:00+05:00",
+    image: "",
+    source: "",
+    sourceLabel: "",
+    text: [
+      "— Şiftda yuriş uçun ~200 km/soat: PlanetF1 va Leicester universiteti hisobi",
+      "— FIA qoidasi: çempionga 70%, oxirgi jamoaga 115% sinov (2026, F4.6)",
+      "— 224 va 368 ta tunnel sinovi qayerdan çiqdi",
+      "— Williams va yana 3 jamoa: TechCrunch, 2024",
+      "— Videoga ataylab kiritilmagan gap va nega",
+      "Havolalar bosiladi, özingiz tekşirib köring"
+    ]
+  },
+  {
+    id: 2488,
+    rukn: "fun",
+    title: "Meta Muse AI agentini Hindistonda avval iOSʼda işga tuşirdi",
+    time: "2026-12-16T18:08:00+05:00",
+    image: "assets/img/2488.jpg",
+    source: "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    sourceLabel: "",
+    text: [
+      "Hindistonda smartfonlarning 90% dan ortiği Androidʼda işlaydi. Şunga qaramay, Muse hozirça faqat iOSʼda işga tuşdi; Android versiyasi keyinroq çiqişi rejalaştirilgan.",
+      "Metaʼga köra, AI agent Zomato, Swiggy va boşqa mahalliy xizmatlarga ulanadi hamda UPI orqali tölovni qöllaydi. Basic tarifi bepul, Power oyiga ₹1,599, Maximum esa ₹8,999 turadi."
+    ]
+  },
+  {
+    id: 2487,
+    rukn: "space",
+    title: "Neptundan narida Yer massasidan 1,5–2 baravar oğir sayyora bölişi mumkin",
+    time: "2026-12-16T12:00:00+05:00",
+    image: "assets/img/2487.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+    sourceLabel: "",
+    text: [
+      "Hisob-kitoblarga köra, PX2 Yer massasidan 1,5–2 baravar oğir bölişi va Quyoş atrofida Yernikidan yuzlab marta uzoq masofada aylanişi mumkin.",
+      "Tadqiqotçilar kompyuter simulyatsiyalarida bu sayyora Neptundan naridagi ayrim muzli jismlarning noodatiy orbitalarini izohlaşi mumkinligini körsatgan. PX2 hozirça kuzatilmagan; Vera C. Rubin observatoriyasining osmon kuzatuvlari modelni tekşirişga yordam berişi mumkin."
+    ]
+  },
+  {
+    id: 2478,
+    rukn: "tech",
+    title: "OpenAIʼning qaytişi muvaffaqiyatli bölgandek!",
+    time: "2026-12-16T10:18:00+05:00",
+    image: "assets/img/2478.jpg",
+    source: "",
+    sourceLabel: "",
+    text: [
+      "GPT 6.3 yordamida yaratilgan loyihalar internetda keng muhokama qilinmoqda. Foydalanuvçilar yangi modelning imkoniyatlarini yuqori baholab, undan olingan natijalarni namoyiş etmoqda.",
+      "GPT 6.2ʼdan keyingi bu özgariş OpenAIʼga bölgan qiziqişni yana oşirgandek.",
+      "GPT 6.3 haqidagi bu daʼvolar hozirça taqdim etilgan manbadagi maʼlumotlarga asoslangan."
+    ]
+  },
+  {
+    id: 2477,
+    rukn: "tech",
+    title: "MetLifeʼning AQŞdagi suğurta portalidan mijozlar maʼlumotlari öğirlangan",
+    time: "2026-12-16T10:00:00+05:00",
+    image: "assets/img/2477.jpg",
+    source: "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+    sourceLabel: "",
+    text: [
+      "Mijozlar tibbiy, stomatologik va boşqa suğurta qoplamalarini boşqaradigan Group Benefits portali 18-noyabrdagi kiberhujumda zarar körgan. MetLife maʼlumotlar oşkor bölganini AQŞ qimmatli qoğozlar nazorati idorasiga bildirgan.",
+      "Kompaniya qaysi maʼlumotlar öğirlangani va qança odam zarar körganini hozirça aniqlamagan. MetLifeʼga köra, hujum nafaqa va suğurta xizmatlari körsatilişiga taʼsir qilmagan."
+    ]
+  },
+  {
     id: 2476,
     rukn: "science",
     title: "Klaviatura kadrda yöq, lekin AI nima yozilganini topdi",

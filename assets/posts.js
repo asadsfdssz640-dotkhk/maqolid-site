@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2490,
+    rukn: "science",
+    title: "Yangi galaktika yulduzlar qanday şakllanişini örganişga yordam beradi",
+    time: "2026-12-16T22:03:00+05:00",
+    image: "assets/img/2490.jpg",
+    source: "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko",
+    sourceLabel: "",
+    text: [
+      "2025-yil sentabrda aniqlangan UMP-DLA-1 galaktikasi asosan vodorod va geliydan iborat. Unda bugungi yulduzlar tuğiladigan muhitlarga xos oğir elementlar juda kam.",
+      "Astronomlar Çilidagi Gemini South teleskopida galaktika yoruğligini ranglarga ajratib, tarkibini ölçadi. Durham universiteti jamoasi esa şu maʼlumotlarni örgandi.",
+      "Olimlar gaz tarkibiga qarab galaktikada ilgari yaşab, halok bölgan yulduzlar qanday bölganini taxmin qilmoqçi. Bu ilk avlod yulduzlari oğir elementlar kam muhitda qanday şakllanganini tekşiriş imkonini beradi."
+    ]
+  },
+  {
     id: 2489,
     rukn: "fun",
     title: "Fakt-çek: \"F1 şiftda yura oladimi va uni kim loyihalaydi?",

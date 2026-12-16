@@ -13,6 +13,32 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2476,
+    rukn: "science",
+    title: "Klaviatura kadrda yöq, lekin AI nima yozilganini topdi",
+    time: "2026-12-15T22:12:00+05:00",
+    image: "assets/img/2476.jpg",
+    source: "",
+    sourceLabel: "",
+    text: [
+      "Bir yigit klaviaturada yozib, videoni OpenAIʼning yangi modeli GPT-6.3 Astraʼga bergan. Model qöl harakatini körgan, tugmalar ovozini eşitgan va 12 daqiqada sözlarni topgan. Soxta parolni esa ataylab aytmagan."
+    ]
+  },
+  {
+    id: 2475,
+    rukn: "science",
+    title: "Ilk koinotdagi ikki ulkan qora tuynukni 570 yoruğlik yili ajratadi",
+    time: "2026-12-15T22:03:00+05:00",
+    image: "assets/img/2475.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+    sourceLabel: "",
+    text: [
+      "Koinot taxminan ikki milliard yoşda bölganida bu ikki qora tuynuk bir-biriga yaqin joylaşgan. Hozirça ular özaro tortişiş kuçi bilan boğlangan emas. Bu natija hozirça preprint — mustaqil ilmiy taqrizdan ötmagan.",
+      "Astronomlar rentgen va körinadigan yoruğlik kuzatuvlarini birlaştirdi. Oradagi galaktika uzoq manbaning yoruğligini bukib, kuçaytirgan. Şu sabab rentgen tasviridagi uç manbadan ikkitasi bitta qora tuynukning takroriy tasviri bölib çiqdi; uçinçisi esa gaz ortida yaşiringan boşqa qora tuynuk.",
+      "Tadqiqotçilar ularni qadimgi galaktikalar qöşilişi bir joyga keltirgan bölişi mumkin, deb hisoblaydi. Juftlik ilk galaktikalar va ulardagi qora tuynuklar qanday ösganini örganiş uçun qiziq. Iş hali ilmiy taqrizdan ötmagan."
+    ]
+  },
+  {
     id: 2474,
     rukn: "fun",
     title: "Britaniya Metaʼdan raqib AI agentlarini WhatsAppʼga qaytarişni talab qildi",

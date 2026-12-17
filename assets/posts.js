@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2495,
+    rukn: "science",
+    title: "Kolorado toğlarida 88 yildan beri AQŞdagi ilk yangi yerqazar turini topişdi",
+    time: "2026-12-17T22:03:00+05:00",
+    image: "assets/img/2495.jpg",
+    source: "https://bnonews.com/index.php/2026/12/scientists-discover-new-species-of-mammal-in-colorado-mountains/",
+    sourceLabel: "",
+    text: [
+      "Koloradoning San-Xuan toğlarida topilgan Miipʉvʉchi yerqazari taxminan 7,6 sm uzunlikda, vazni esa nikel tangadan kam. AQŞda yangi yiğilgan namunalar asosida yerqazarning yangi turi oxirgi marta 1938-yilda aniqlangan.",
+      "Tadqiqot rahbari Çristy McCain noodatiy namunani 2012-yilda payqagan. Jamoa 2024-yilda yana ikkitasini tutib, boş suyaklarini skanerladi va genlarini soliştirdi. Şu tekşiruvlar uning alohida tur ekanini tasdiqladi.",
+      "Hozirgaça atigi töqqizta namuna topilgan, barçasi 2300–2600 metr balandlikdagi bir toğ hududidan. Olimlar tur kamyob bölişi mumkin deb hisoblaydi; uning qançalik keng tarqalganini biliş uçun yana kuzatiş kerak."
+    ]
+  },
+  {
     id: 2494,
     rukn: "fun",
     title: "Physical Intelligence π1 modeli qariyb 7 daqiqalik vazifalarni bajarişini aytdi",

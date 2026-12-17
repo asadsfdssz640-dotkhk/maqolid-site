@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2494,
+    rukn: "fun",
+    title: "Physical Intelligence π1 modeli qariyb 7 daqiqalik vazifalarni bajarişini aytdi",
+    time: "2026-12-17T18:09:00+05:00",
+    image: "assets/img/2494.jpg",
+    source: "https://theaiinsider.tech/2026/12/17/physical-intelligence-unveils-%CF%801-robot-ai-model-raises-1-5b-at-20-6b-valuation/",
+    sourceLabel: "",
+    text: [
+      "Bu robot vazifaning kamida yarmini bajara oladi degani. Kompaniya π1 modelini elektron qismlarni yiğiş, buyurtmalarni qadoqlaş va uy yumuşlarida namoyiş etdi.",
+      "Physical Intelligence 10 ming sinovda π1 uçun bu çegara qariyb 7 daqiqa, avvalgi modelida esa 39 soniya bölganini aytdi. Natijalar mustaqil tasdiqlanmagan.",
+      "Reutersʼning masaladan xabardor şaxsga tayanib yozişiça, kompaniya $20,6 milliard bahoda $1,5 milliarddan köproq mablağ jalb qilgan."
+    ]
+  },
+  {
     id: 2493,
     rukn: "useful",
     title: "Meta ösmirlarga 15 daqiqadan keyin tanaffus eslatmasini joriy qilmoqda",

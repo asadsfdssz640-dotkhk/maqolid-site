@@ -13,6 +13,45 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2493,
+    rukn: "useful",
+    title: "Meta ösmirlarga 15 daqiqadan keyin tanaffus eslatmasini joriy qilmoqda",
+    time: "2026-12-17T14:09:00+05:00",
+    image: "assets/img/2493.jpg",
+    source: "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    sourceLabel: "",
+    text: [
+      "Meta bu eslatmalarni AQŞning dasturda qatnaşayotgan ştatlarida joriy eta boşladi. 13–17 yoşdagilar kunlik foydalaniş 60 va 90 daqiqaga yetganda ham ilovalarni töxtatiş haqida eslatma oladi.",
+      "Kelasi yildan ota-onalar ikki ilova uçun birgalikda kunlik 2 soatlik limit belgilay oladi. Meta tungi va maktab soatlarida bildirişnomalarni ham öçiradi; xavfsizlik ogohlantirişlari va şaxsiy xabarlar bundan mustasno."
+    ]
+  },
+  {
+    id: 2492,
+    rukn: "space",
+    title: "Barnard yulduzi atrofida astronomlar Veneradan yengil sayyora topdi",
+    time: "2026-12-17T12:02:00+05:00",
+    image: "assets/img/2492.jpg",
+    source: "https://www.skyatnightmagazine.com/space-science/exoplanet-barnard-b-discovery",
+    sourceLabel: "",
+    text: [
+      "Barnard b Veneraning yarmiça massaga ega, lekin öz yulduzini uç Yer kunidan sal köproq vaqtda aylanib çiqadi. Bu kiçik, toşli ekzosayyora — boşqa yulduz atrofidagi sayyora.",
+      "Barnard yulduzi bizdan taxminan 6 yoruğlik yili uzoqda va Quyoş tizimiga eng yaqin yakka yulduz. Maʼlumotlar uning atrofida yana uçta sayyora bölişi mumkinligini körsatadi, ammo ular hozirça tasdiqlanmagan."
+    ]
+  },
+  {
+    id: 2491,
+    rukn: "tech",
+    title: "Meta Muse yordamçisini AQŞdagi AI közoynaklarida beta sinovidan ötkazmoqda",
+    time: "2026-12-17T10:04:00+05:00",
+    image: "assets/img/2491.jpg",
+    source: "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    sourceLabel: "",
+    text: [
+      "AQŞda mos Meta közoynaklari uçun Muse yordamçisi beta sinovida işga tuşmoqda. Uni nomi bilan çaqirib, eslatma qöyiş yoki körgan tadbirni taqvimga kiritişni söraş mumkin.",
+      "Metaʼga köra, közoynakda hujjatni tahrirlaşni sörab, özgarişlarni telefonda tekşirsa böladi. Hozirça navigatsiya va ayrim boşqa funksiyalar Muse bilan işlamaydi."
+    ]
+  },
+  {
     id: 2490,
     rukn: "science",
     title: "Yangi galaktika yulduzlar qanday şakllanişini örganişga yordam beradi",

@@ -13,6 +13,46 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2500,
+    rukn: "fun",
+    title: "Google Finance investitsiyalarni kuzatiş uçun iPhone ilovasini çiqardi",
+    time: "2026-12-18T18:08:00+05:00",
+    image: "assets/img/2500.jpg",
+    source: "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+    sourceLabel: "",
+    text: [
+      "Ilovada portfeldagi aktivlar taqsimoti, jamlaniş xatarlari va kunlik körsatkiçlarni köriş mumkin. Foydalanuvçilar portfel yaratişi yoki uni özgartirişi ham mumkin.",
+      "Moliyaga oid savollarga AI javob beradi va javoblarda tegişli veb-havolalarni körsatadi.",
+      "Aksiyalarni kuzatiş uçun röyxatlar tuziş, interaktiv grafiklarni köriş va aksiyalar harakatiga taʼsir qiluvçi muhim voqealarni kuzatiş mumkin."
+    ]
+  },
+  {
+    id: 2499,
+    rukn: "useful",
+    title: "Lovable matnli körsatmalar bilan iOS va Android ilovalari yaratadi",
+    time: "2026-12-18T14:05:00+05:00",
+    image: "assets/img/2499.jpg",
+    source: "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    sourceLabel: "",
+    text: [
+      "Dasturlaşni bilmasangiz ham, ilovani telefoningizda sinab, Apple va Google dökonlariga topşirişingiz mumkin. Lovable — sunʼiy intellekt yordamida kod yozmasdan ilova yaratiş platformasi.",
+      "Noldan mobil ilova yaratiş yoki mavjud veb-ilovani telefonga mos ilovaga aylantiriş mumkin. Lovableʼning aytişiça, bu imkoniyat barça obuna rejalarida işlaydi."
+    ]
+  },
+  {
+    id: 2498,
+    rukn: "space",
+    title: "Algoritm Rubin maʼlumotlaridan Quyoş tizimida 6 200 yangi jismni topdi",
+    time: "2026-12-18T12:03:00+05:00",
+    image: "assets/img/2498.jpg",
+    source: "https://www.omanobserver.om/article/1201016/world/region/over-6000-newfound-objects-are-cruising-through-the-solar-system",
+    sourceLabel: "",
+    text: [
+      "Topilgan jismlardan biri taxminan 250 metrli asteroid: u Yerdan 4,8 million kilometrdan yaqin masofada ötadi. Masofa yaqin hisoblanadi, ammo olimlar asteroid kamida keyingi bir neça ming yil içida Yerga urilmasligini aytmoqda.",
+      "Asteroid Institute jamoasi Çilidagi Rubin observatoriyasi töplagan millionlab yoruğlik nuqtalarini algoritm bilan saralab, Quyoş tizimidagi 6 200 ta yangi jismni ajratib çiqdi."
+    ]
+  },
+  {
     id: 2497,
     rukn: "tech",
     title: "Astra 6.3 şredderda maydalangan hujjatlarni qayta tiklaşni örgandi",

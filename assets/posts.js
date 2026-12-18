@@ -13,6 +13,40 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2497,
+    rukn: "tech",
+    title: "Astra 6.3 şredderda maydalangan hujjatlarni qayta tiklaşni örgandi",
+    time: "2026-12-18T10:23:00+05:00",
+    image: "assets/img/2497.jpg",
+    source: "",
+    sourceLabel: "",
+    text: [
+      "thijs ismli foydalanuvçi Codexʼdagi model yordamida qoğoz bölaklaridan asl hujjatlarni qayta yiğuvçi algoritm yaratiş mumkinligini körsatdi.",
+      "Jarayon quyidagiça işlaydi:",
+      "Şredderdan çiqqan qoğoz bölaklari şaffof şişa ustiga teriladi va ikki tomondan suratga olinadi.",
+      "Algoritm bölaklarning şakli, harflar çetlari, qoğoz teksturasi va kesiliş xususiyatlarini tahlil qiladi.",
+      "Söng bölaklarni moslaştirib, hujjat sahifalarini qayta yiğadi.",
+      "Aniqlikni qanday tekşiradi?",
+      "Model avval virtual şredder yaratib, algoritmni sunʼiy ravişda maydalangan hujjatlarda sinovdan ötkazadi.",
+      "Muhim jihati: tiklaş jarayonida faqat asl fotosuratlardagi piksellardan foydalaniladi. Yöqolgan matn sunʼiy ravişda töldirilmaydi. Agar biror bölakning joylaşuviga işonç bölmasa, algoritm uni böş qoldiradi.",
+      "Natijada qayta tiklangan sahifalar, yiğiş aniqligi hisoboti va jarayonni körsatuvçi HTML animatsiya olinadi.",
+      "Sinov uçun işlatilgan prompt: https://docs.google.com/document/d/19t-wdCapbCBfnEQmI1Xfg2NwRLAH8LXwsfcxegfQ6Oo/edit?usp=sharing"
+    ]
+  },
+  {
+    id: 2496,
+    rukn: "tech",
+    title: "Metaʼning yangi modeli rasm va audiodan ovozli video yasaydi",
+    time: "2026-12-18T10:08:00+05:00",
+    image: "assets/img/2496.jpg",
+    source: "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+    sourceLabel: "",
+    text: [
+      "Muse Video 2 matn, rasm, video yoki audiodan 4–30 soniyalik, 720p ovozli klip yaratadi. Mavjud videoni qayta işlaş yoki oxirgi kadridan davom ettiriş ham mumkin.",
+      "Rasm yaratiş va tahrirlaş uçun Muse Image 2 ham çiqdi. Ikkala model Museʼda va API orqali işlaydi. Artificial Analysis Muse Video 2ʼni oltita video reytingining beştasida birinçi öringa qöygan."
+    ]
+  },
+  {
     id: 2495,
     rukn: "science",
     title: "Kolorado toğlarida 88 yildan beri AQŞdagi ilk yangi yerqazar turini topişdi",

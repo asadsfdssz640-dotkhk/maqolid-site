@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2501,
+    rukn: "science",
+    title: "Arktika bakteriyasi atseton va yoruğlikdan foydalanişi mumkin",
+    time: "2026-12-18T22:03:00+05:00",
+    image: "assets/img/2501.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+    sourceLabel: "",
+    text: [
+      "Bofort dengizining muzli suvlarida yaşovçi Porticoccus arcticus ayrim namunalardagi bakteriyalarning 9 foizigaça yetgan. Uning oziqa kam suvda qanday yaşaşi qiziq savol.",
+      "Concordia universiteti tadqiqotçilari bakteriya genlari va ularning faolligini tekşirdi. Atsetonni qayta işlaş hamda yoruğlikni yutiş bilan boğliq genlar eng faol genlar qatorida edi.",
+      "Olimlar bakteriya atsetondan foydalanib, karbonat angidridni ham öz tarkibiga kiritişi mumkin deb hisoblaydi. Bu oziqa kam suvda qöl kelişi mumkin, lekin xulosa hozirça genetik dalillarga asoslangan."
+    ]
+  },
+  {
     id: 2500,
     rukn: "fun",
     title: "Google Finance investitsiyalarni kuzatiş uçun iPhone ilovasini çiqardi",

@@ -13,6 +13,19 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2502,
+    rukn: "space",
+    title: "Webb Hebe galaktikasida ilk yulduzlarga öxşaş yulduzlarni köp topdi",
+    time: "2026-12-19T12:02:00+05:00",
+    image: "assets/img/2502.jpg",
+    source: "https://www.esa.int/fi/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+    sourceLabel: "kompaniya bayonoti",
+    text: [
+      "Hebe galaktikasi Katta portlaşdan atigi 440 million yil keyin mavjud bölgan. Webb kuzatuviga köra, undagi yulduzlarning katta qismi ilk yulduzlarga öxşaydi.",
+      "Bu topilma vodorod va geliydan iborat dastlabki gaz bulutlari yuz millionlab yil saqlanib, keyin yulduzlar hosil qilgan degan nazariyani qöllab-quvvatlaydi. Yulduzlarning aniq uluşi keltirilmagan."
+    ]
+  },
+  {
     id: 2501,
     rukn: "science",
     title: "Arktika bakteriyasi atseton va yoruğlikdan foydalanişi mumkin",

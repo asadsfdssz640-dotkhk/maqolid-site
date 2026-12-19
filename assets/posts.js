@@ -13,6 +13,32 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2504,
+    rukn: "fun",
+    title: "ChatGPT iPhoneʼda suhbat paytida kamera yoki ekran tasvirini ham köradi",
+    time: "2026-12-19T18:06:00+05:00",
+    image: "assets/img/2504.jpg",
+    source: "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
+    sourceLabel: "",
+    text: [
+      "Be My Eyes bu imkoniyatni közi ojiz va körişi past odamlar bilan sinab körgan. Sinovçi Danielle yangi ten palitrasini kameraga körsatganida, ChatGPT uni qayerga surtişni aytib, ikki közdagi natijani soliştirişga yordam bergan.",
+      "OpenAIʼning GPT-Live-1.2 modeli iPhoneʼdagi ChatGPT Voice suhbat davomida foydalanuvçini tinglab, javob berayotganida kamera videosi yoki ekran tasvirini ham qayta işlaydi."
+    ]
+  },
+  {
+    id: 2503,
+    rukn: "useful",
+    title: "TikTok €1,91 mlrd jarima oldi, çeksiz aylantirişni olib taşlaşi kerak",
+    time: "2026-12-19T14:08:00+05:00",
+    image: "assets/img/2503.jpg",
+    source: "https://www.bbc.com/news/articles/cqe8770kw60go",
+    sourceLabel: "",
+    text: [
+      "Yevropa Komissiyasi TikTok foydalanuvçilarga zarar yetişi, jumladan qaram qiluvçi dizayn bilan boğliq xavflarni yetarliça kamaytirmaganini bildirdi. Qaror Yevropa Ittifoqidagi 189 mln foydalanuvçiga xizmat qiladigan platformaga tegişli.",
+      "Komissiya buni texnologiya kompaniyalariga solgan eng katta jarimasi deb atadi. TikTok esa qaror obyektiv dalillarga asoslanmaganini aytib, apellyatsiya berişini bildirdi."
+    ]
+  },
+  {
     id: 2502,
     rukn: "space",
     title: "Webb Hebe galaktikasida ilk yulduzlarga öxşaş yulduzlarni köp topdi",

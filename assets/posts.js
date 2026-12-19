@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2506,
+    rukn: "science",
+    title: "Astronomlar tasodifan oğir elementlari eng kam galaktikani topdi",
+    time: "2026-12-19T22:03:00+05:00",
+    image: "assets/img/2506.jpg",
+    source: "https://tech.news.am/en/news/8377",
+    sourceLabel: "",
+    text: [
+      "Katta portlaşdan 1,1 milliard yil ötganida ham UMP-DLA-1 galaktikasining gazi oğir elementlarga nihoyatda kambağal bölgan. U öz turidagi galaktikalar orasida bu elementlar eng kam uçraydigani.",
+      "Astronomlar Çilidagi Gemini South teleskopida uzoqdagi yorqin kvazar nurini tekşirdi. Nur yölida turgan galaktika gazi uning ayrim ranglarini yutgan. Şu izlar orqali gaz tarkibini ölçaşdi: uglerodning nisbiy miqdori Quyoş tizimidagining taxminan 1/11 000 qismiga teng.",
+      "Uglerod gaz bulutlarining sovişiga yordam beradi. Olimlar uning kamligi kiçik yulduzlar tuğilişini qiyinlaştirişi mumkin, deb hisoblaydi. Bu galaktika ilk davrda yulduzlar kimyoviy jihatdan kambağal gazdan qanday tuğilganini tekşirişga imkon beradi."
+    ]
+  },
+  {
     id: 2504,
     rukn: "fun",
     title: "ChatGPT iPhoneʼda suhbat paytida kamera yoki ekran tasvirini ham köradi",

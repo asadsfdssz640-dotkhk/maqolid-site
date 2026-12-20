@@ -13,6 +13,19 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2507,
+    rukn: "tech",
+    title: "Geminiʼning yangi agenti Helium modeli bilan işlaydi",
+    time: "2026-12-20T10:10:00+05:00",
+    image: "assets/img/2507.jpg",
+    source: "https://pulse2.com/google-gemini-helium/",
+    sourceLabel: "",
+    text: [
+      "Google Heliumʼni köp vazifani bir paytda bajarişga möljallagan. Model tadqiqot, fayl qidiriş va boşqa işlarni parallel bajaruvçi yordamçi agentlarda ham işlaşi mumkin.",
+      "Google keltirgan Agent Arena sinovida Helium vazifalarni median hisobda 43% tezroq bajargan, har bir vazifaning median xarajati esa 17% past bölgan. Bu körsatkiçlar kompaniya taqdim etgan natijalar, mustaqil tasdiq emas."
+    ]
+  },
+  {
     id: 2506,
     rukn: "science",
     title: "Astronomlar tasodifan oğir elementlari eng kam galaktikani topdi",

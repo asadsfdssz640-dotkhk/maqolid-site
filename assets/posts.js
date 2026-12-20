@@ -13,6 +13,32 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2509,
+    rukn: "useful",
+    title: "Google robotni boşqariş vazifalari 55% gaça tezlaşganini aytdi",
+    time: "2026-12-20T14:07:00+05:00",
+    image: "assets/img/2509.jpg",
+    source: "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+    sourceLabel: "",
+    text: [
+      "Gemini Helium va Antigravityʼning yangilangan plaginlari robotga jonli kamera tasvirini tekşirib, buyumni uşlaşdan oldin uning joyini tasdiqlaş imkonini beradi.",
+      "Googleʼga köra, bitta boşqaruv vazifasi Hydrogen va eski plagin bilan işlagandagidan 55% gaça tezroq bajarilgan. Vazifaga sarflangan umumiy tokenlar soni ham 58% gaça kamaygan. Bu natijalar hozirça mustaqil tasdiqlanmagan."
+    ]
+  },
+  {
+    id: 2508,
+    rukn: "space",
+    title: "Roman teleskopi ilk tasvirida 10–15 million yulduzni ajratdi",
+    time: "2026-12-20T12:03:00+05:00",
+    image: "assets/img/2508.jpg",
+    source: "https://www.universetoday.com/articles/nancy-grace-romans-first-images-surprises-and-discoveries-everywhere",
+    sourceLabel: "",
+    text: [
+      "Kalibrlaş uçun olingan Katta Magellan Buluti tasvirida 10–15 million alohida yulduz körindi. NASA eʼlon qilgan bu ilk tasvirda ziç yulduz tödalari va olisdagi galaktikalar ham bor.",
+      "Roman teleskopi bulutni 28 soat davomida sakkizta filtr bilan tasvirladi. U Yerdan taxminan 8 500 yoruğlik yili uzoqdagi Karina tumanligida ham minglab yulduzlarni kördi. Tasvirlar teleskop bir kadrda juda köp jismni ajrata olişini körsatadi."
+    ]
+  },
+  {
     id: 2507,
     rukn: "tech",
     title: "Geminiʼning yangi agenti Helium modeli bilan işlaydi",

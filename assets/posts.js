@@ -13,6 +13,33 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2511,
+    rukn: "science",
+    title: "Ikki oylik AI tahlili DNKni kesişi mumkin bölgan fermentlarga işora qildi",
+    time: "2026-12-20T22:03:00+05:00",
+    image: "assets/img/2511.jpg",
+    source: "https://www.bbc.com/news/articles/cq8e00j065nro",
+    sourceLabel: "",
+    text: [
+      "Claude taklif qilgan ğoyalardan biri ilgari aniqlanmagan fermentlar oilasiga taalluqli. Bu fermentlar DNKni kesişi mumkin, lekin ularning mavjudligi va xususiyatlari hali tasdiqlanmagan.",
+      "Minglab Claude agentlari ikki oy davomida ommaviy genomik maʼlumotlarni körib çiqdi. Anthropic yuzlab gipotezani eʼlon qildi va ayrimlarini San-Fransiskodagi laboratoriyasida sinay boşladi.",
+      "Kompaniya dastlabki dalillar törtta ğoyani, jumladan şu fermentlar haqidagi taxminni qöllaşini bildirdi. Endi taşqi olimlarga ham gipotezalarni tekşiriş uçun grant taklif qilmoqda: AI maʼlumotdan ilğagan qonuniyat haqiqatan biologiyada işlaydimi, buni tajriba körsatadi."
+    ]
+  },
+  {
+    id: 2510,
+    rukn: "fun",
+    title: "OpenAI GPT‑Live‑1.2 modeli ChatGPTʼda jonli video va ekranni tuşunadi",
+    time: "2026-12-20T18:07:00+05:00",
+    image: "assets/img/2510.jpg",
+    source: "https://shattered.io/chatgpt-live-video-gpt-live-1-2-four-paid-tiers-ios-android-dec-19/",
+    sourceLabel: "",
+    text: [
+      "OpenAI eʼloniga köra, GPT‑Live‑1.2 foydalanuvçini tinglab, javob berayotgan paytda kamera videosi yoki telefon ekranini ham qayta işlay oladi.",
+      "Video funksiyalari ChatGPTʼning iOS va Android ilovalarida işlaydi. Kompaniya model Plus, Pro, Business va Enterprise foydalanuvçilari uçun standart ovoz modeliga aylanişini aytdi."
+    ]
+  },
+  {
     id: 2509,
     rukn: "useful",
     title: "Google robotni boşqariş vazifalari 55% gaça tezlaşganini aytdi",

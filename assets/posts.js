@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2518,
+    rukn: "science",
+    title: "Auanema çuvalçangi embrionida DNKning 61 foizi yöqoladi",
+    time: "2026-12-21T22:00:00+05:00",
+    image: "",
+    source: "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+    sourceLabel: "",
+    text: [
+      "Auanema rhodense çuvalçangining deyarli barça tana hujayralari rivojlaniş paytida DNKsining katta qismini yöqotadi. Töliq genom faqat ikki hujayrada qoladi.",
+      "Olimlar DNKning uzun bölaklarini öqib, embrion rivojlanişida xromosomalar qanday özgarişini kuzatdi. Kesiliş 12 hujayrali bosqiçda boşlanadi; embrion taxminan 30 hujayraga yetgunça yöqotişning aksariyati sodir böladi.",
+      "Çiqarib taşlangan DNK asosan takrorlanuvçi qismlardan iborat. Olimlar ularni yöqotiş hujayralarni himoya qilişi mumkin deb taxmin qilmoqda. Jarayon qanday işlaşini biliş kelajakda DNKning katta qismlarini olib taşlaş usullariga yöl oçişi mumkin."
+    ]
+  },
+  {
     id: 2517,
     rukn: "fun",
     title: "Meta Muse Glimmer 1.5: 24 GB videokartada işlaydigan oçiq model",

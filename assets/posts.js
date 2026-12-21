@@ -13,6 +13,46 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2517,
+    rukn: "fun",
+    title: "Meta Muse Glimmer 1.5: 24 GB videokartada işlaydigan oçiq model",
+    time: "2026-12-21T18:00:00+05:00",
+    image: "assets/img/2517.jpg",
+    source: "https://www.arageek.com/en/meta-releases-muse-glimmer-1-5-an-open-coding-model-that-runs-on-one-gpu",
+    sourceLabel: "",
+    text: [
+      "Muse Glimmer 1.5ʼning xotirani kamroq talab qiladigan versiyasini bitta 24 GB videokartada ham işlatiş mumkin. Modelni Hugging Faceʼdan Apaçe 2.0 litsenziyasi bilan yuklab olib, moslaştiriş mumkin.",
+      "Meta boş AI direktori Alexandr Wang model kattaroq kod yoziş vazifalarida yaxşiroq işlaşini aytdi, lekin buning aniq ölçovlari keltirilmagan. Model faktlarga oid savollarda qiynaladi."
+    ]
+  },
+  {
+    id: 2516,
+    rukn: "useful",
+    title: "Claude agentlari genetikada ön minglab ehtimoliy kaşfiyot qildi: Anthropic ularni tekşirişga 100 mln dollar ajratadi",
+    time: "2026-12-21T16:25:00+05:00",
+    image: "assets/img/2516.jpg",
+    source: "https://www.anthropic.com/conjectures",
+    sourceLabel: "kompaniya eʼloni",
+    text: [
+      "Minglab Claude agentlari ikki oy davomida oçiq genetik maʼlumotlarni örganib, ön minglab ehtimoliy kaşfiyotni ilgari surdi. Anthropic olimlari ulardan bir neça yuztasini tanlab, «Claude Conjectures» oçiq katalogiga joyladi.",
+      "Ular orasida tabiiy gen muharrirlari, marjonlardagi ğayrioddiy DNK kesuvçi ferment, inson miyasidagi yangi gen va akulalarning ötkir hid bilişini izohlaşi mumkin bölgan genlar bor. Bular hali gipoteza, laboratoriyada tasdiqlanmagan.",
+      "Anthropic törttasi böyiça dastlabki laboratoriya natijalarini eʼlon qildi va boşqa laboratoriyalarni ham moliyalaştiradi. Tanlangan har bir loyiha 120 000 dollar pul va Claude uçun 100 000 dollarlik kredit oladi. Gipoteza tasdiqlanmasa ham, natijani eʼlon qiliş söraladi."
+    ]
+  },
+  {
+    id: 2515,
+    rukn: "useful",
+    title: "Roblox 3D kontent yaratiş va video AI baholaş yönalişidagi ikki kompaniyani sotib olmoqda",
+    time: "2026-12-21T14:06:00+05:00",
+    image: "assets/img/2515.jpg",
+    source: "https://appdevelopermagazine.com/ai-3d-assets-roblox-acquires-customuse/",
+    sourceLabel: "",
+    text: [
+      "Customuse AI yordamida 3D kontent yaratadi. Roblox uning vositalarini Studio va Buildʼga olib kirmoqçi: ijodkorlar ular orqali öyin buyumlari va kiyimlar yasaşi mumkin.",
+      "Ikkinçi kompaniya — Flowstate — video bilan işlaydigan AI ustida işlaydi. Roblox uning tajribasidan AI yaratgan video natijalarini baholaşda foydalanmoqçi."
+    ]
+  },
+  {
     id: 2514,
     rukn: "space",
     title: "NASAʼning Roman teleskopi yulduz nurining 99,9999 foizdan ortiğini tösdi",

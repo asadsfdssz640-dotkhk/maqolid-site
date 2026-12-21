@@ -13,6 +13,44 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2514,
+    rukn: "space",
+    title: "NASAʼning Roman teleskopi yulduz nurining 99,9999 foizdan ortiğini tösdi",
+    time: "2026-12-21T12:03:00+05:00",
+    image: "assets/img/2514.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+    sourceLabel: "",
+    text: [
+      "Beta Carinae nurining 99,9999 foizdan ortiği tösildi — bu yulduz yonidagi xira jismlarni köriş uçun zarur. Koronagraf — yulduz nurini tösuvçi qurilma.",
+      "NASA jamoasi niqoblar va şakli özgaradigan közgularni önlab marta sozladi. Har bir sozlaş bir soat davom etdi. Bu sayyora surati emas: Beta Carinae atrofida hozirça maʼlum sayyora yöq. NASA şu usul bilan boşqa yulduzlar atrofidagi sayyoralarni bevosita suratga olişni maqsad qilgan."
+    ]
+  },
+  {
+    id: 2513,
+    rukn: "tech",
+    title: "Claudeʼning Quick Write vositasi kompyuterda ovozdan matn kiritadi",
+    time: "2026-12-21T10:06:00+05:00",
+    image: "assets/img/2513.jpg",
+    source: "https://finance.biggo.com/news/a742ae89-9ffe-424b-808a-855036338411",
+    sourceLabel: "",
+    text: [
+      "Anthropicʼning Quick Write vositasi ovozda matn yoziş, uni tahrirlaş va javob qoralamasini tayyorlaşga imkon beradi. Beta versiya Windows, Mac va Linuxʼdagi Claude ilovasida işlaydi.",
+      "Ovozdan matnga ötkaziş 60 tilni qöllab-quvvatlaydi. Quick Write terminal va parol kiritiş maydonlarida işlamaydi."
+    ]
+  },
+  {
+    id: 2512,
+    rukn: "useful",
+    title: "https://youtu.be/81dXb0wrYM4",
+    time: "2026-12-21T09:49:00+05:00",
+    image: "",
+    source: "",
+    sourceLabel: "",
+    text: [
+
+    ]
+  },
+  {
     id: 2511,
     rukn: "science",
     title: "Ikki oylik AI tahlili DNKni kesişi mumkin bölgan fermentlarga işora qildi",

@@ -13,6 +13,70 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2532,
+    rukn: "fun",
+    title: "SoftBank va Daiwa House qurilişda gumanoid robotni sinay boşladi",
+    time: "2026-12-22T18:02:00+05:00",
+    image: "assets/img/2532.jpg",
+    source: "https://theaiinsider.tech/2026/12/22/softbank-daiwa-house-begin-testing-humanoid-robot-for-construction-work-in-japan/",
+    sourceLabel: "tasdiqlanmagan xabar",
+    text: [
+      "Sinovlar hozirça ofis, dökon, ombor va mehmonxonalardagi içki pol işlari bilan çeklangan.",
+      "SoftBank va Daiwa House Industry robot pol panellari ostiga yelim surtib, tayançlarni örnata olişini tekşirmoqda.",
+      "Muhandislar robotni quriliş maydoniga öxşaş joyda masofadan boşqarib, AIʼni öqitiş uçun uning harakatlari haqidagi maʼlumotlarni yiğmoqda. Robot vazifalarni qançalik işonçli bajarişi hali baholanmoqda."
+    ]
+  },
+  {
+    id: 2531,
+    rukn: "useful",
+    title: "şuga yordamlaşvoringlar boost uçun",
+    time: "2026-12-22T16:22:00+05:00",
+    image: "",
+    source: "",
+    sourceLabel: "",
+    text: [
+
+    ]
+  },
+  {
+    id: 2530,
+    rukn: "useful",
+    title: "https://t.me/boost/MAQOLID",
+    time: "2026-12-22T16:22:00+05:00",
+    image: "",
+    source: "",
+    sourceLabel: "",
+    text: [
+
+    ]
+  },
+  {
+    id: 2529,
+    rukn: "useful",
+    title: "Claudeʼning bepul rejasida Sonnet 5.6 standart modelga aylandi",
+    time: "2026-12-22T14:06:00+05:00",
+    image: "assets/img/2529.jpg",
+    source: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    sourceLabel: "kompaniya bayonoti",
+    text: [
+      "Claudeʼni işlab çiquvçi kompaniya Sonnet 5.6 bilan birga Opus 5.6ʼni ham taqdim etdi. Ikkalasi kodlaş, tahlil va dizayn vazifalari uçun möljallangan.",
+      "Kompaniya aytişiça, Opus 5.6 avvalgi Opus 5.5 bilan bir xil narxda. Sonnet 5.6ʼning har bir tokeni narxi ham Sonnet 5.5ʼnikidek. Modellarning yaxşilangani haqidagi daʼvolar böyiça mustaqil sinov natijasi keltirilmagan."
+    ]
+  },
+  {
+    id: 2528,
+    rukn: "space",
+    title: "Webbning sirli qizil nuqtalari yoş yulduz tödalari bölişi mumkin",
+    time: "2026-12-22T12:02:00+05:00",
+    image: "assets/img/2528.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+    sourceLabel: "",
+    text: [
+      "Webb körgan yorqin qizil nuqtalar Katta portlaşdan 600 million yil keyingi koinotda bor, 1,5 milliard yil keyingi kuzatuvlarda esa yöqolgandek körinadi. Texas universiteti astronomlari ularni yoş globulyar klasterlar — ziç joylaşgan yulduzlar tödalari — bölişi mumkin deb hisoblaydi.",
+      "Bu izohga köra, töda markazidagi nihoyatda katta yulduz nuqtalarning ayrim ğalati belgilarini tuşuntirişi mumkin. Boğliqlik hali tasdiqlanmagan: boşqa taxmin ularning markazida gaz bilan öralgan ulkan qora tuynuk borligini aytadi."
+    ]
+  },
+  {
     id: 2526,
     rukn: "tech",
     title: "intro uçun yangi video tayyorladim",

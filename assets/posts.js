@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2519,
+    rukn: "tech",
+    title: "YouTube kanallar dizaynini yangiladi: endi yuqorida video muqova işlaydi",
+    time: "2026-12-22T08:38:00+05:00",
+    image: "assets/img/2519.png",
+    source: "https://tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners",
+    sourceLabel: "",
+    text: [
+      "YouTube kanal sahifasining yuqorisidagi statik rasm örniga çeksiz takrorlanadigan qisqa rolik qöyiş imkoniyati paydo böldi. Rolik ovozsiz takrorlanadi va kompyuterda ham, mobil ilovada ham körinadi.",
+      "Buning uçun ijodkor öz kanalidagi gorizontal (16:9) videodan parça tanlaydi. Parça kamida 6 soniya bölişi kerak. Vertikal Şorts bu maqsadga yaramaydi.",
+      "Televizorlarda hali eski statik rasm qoladi."
+    ]
+  },
+  {
     id: 2518,
     rukn: "science",
     title: "Auanema çuvalçangi embrionida DNKning 61 foizi yöqoladi",

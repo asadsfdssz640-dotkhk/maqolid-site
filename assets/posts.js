@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2534,
+    rukn: "science",
+    title: "Siçqonlar miyasidagi mavjud blyaşkalar kamaydi, xotirasi esa saqlanib qoldi",
+    time: "2026-12-22T22:00:00+05:00",
+    image: "assets/img/2534.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+    sourceLabel: "",
+    text: [
+      "2025-yil noyabrda çop etilgan tadqiqotda olimlar Altsgeymer belgilari allaqaçon boşlangan siçqonlarni örgandi. Ular miya hujayralaridagi Sox9 oqsilini köpaytirganda, kasallik bilan boğliq mavjud amiloid blyaşkalari samaraliroq tozalandi.",
+      "Tadqiqotçilar olti oy davomida siçqonlarning buyum va joylarni tanişini sinadi, söng miyalarini tekşirdi. Sox9 köpaytirilgan siçqonlar bu qobiliyatlarini saqlab qoldi; oqsil yöq qilinganda esa blyaşkalar tezroq töplandi.",
+      "Olimlarning izohiça, Sox9 astrotsitlar — miyadagi yordamçi hujayralarga amiloidni tanib, yutişda kömaklaşadi. Bu mavjud blyaşkalarni tozalaş yölini körsatadi, lekin usul odamlarda samara berişi hali tasdiqlanmagan."
+    ]
+  },
+  {
     id: 2532,
     rukn: "fun",
     title: "SoftBank va Daiwa House qurilişda gumanoid robotni sinay boşladi",

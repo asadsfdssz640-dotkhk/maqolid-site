@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2521,
+    rukn: "tech",
+    title: "Kelgusi yili iPhone 18 yangi dizaynga ega bo'lishi mumkin",
+    time: "2026-12-22T11:10:00+05:00",
+    image: "assets/img/2521.png",
+    source: "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/",
+    sourceLabel: "MacRumors",
+    text: [
+      "Yaqinda chiqqan iPhone 18 maketi orqa kamera uchun odatdagi bo‘rtib turgan qismsiz, tekis shisha panel bilan tasvirlangan. Maketni YouTube kanali Max Tech e’lon qildi, chiroq ham boshqacha joylashgan.",
+      "Oddiy iPhone 18 2027-yil bahorida chiqishi kutilmoqda. Ammo bu hali rasmiy ma’lumot emas. Fevralda sizib chiqaruvchi boshqa fikr bildirgan: iPhone 18 da jiddiy dizayn o‘zgarishi bo‘lmaydi.",
+      "Shuning uchun dizayn haqida xulosa Apple rasmiy e’lon qilguncha kutish kerak."
+    ]
+  },
+  {
     id: 2519,
     rukn: "tech",
     title: "YouTube kanallar dizaynini yangiladi: endi yuqorida video muqova işlaydi",

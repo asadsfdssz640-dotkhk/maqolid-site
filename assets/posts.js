@@ -13,17 +13,32 @@
 */
 window.MAQOLID_POSTS = [
   {
-    id: 2521,
+    id: 2525,
+    rukn: "tech",
+    title: "Anthropic Claude Opus 5.6 va Sonnet 5.6 modellarini taqdim etdi",
+    time: "2026-12-22T11:20:00+05:00",
+    image: "assets/img/2525.png",
+    source: "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+    sourceLabel: "SiliconANGLE",
+    text: [
+      "Ikkala model 21-dekabr kuni chiqdi. Ular barcha pullik tariflarda mavjud, Sonnet 5.6 esa bepul foydalanuvchilar uchun asosiy model boldi.",
+      "Narxlar oldingi versiyalardagi bilan bir xil: Opus 5.6 uchun 1 million kirish tokeni $4, chiqish tokeni $20. Sonnet 5.6 uchun esa $2 va $10.",
+      "Opus 5.6 ning umumiy chiqarilishi xavfsizlik himoyasi mustahkamlangunga qadar kechiktirildi. Modelga oldindan o‘qitish (pretraining) tadqiqotlariga yordam bermaydigan filtr qo‘shilgan."
+    ]
+  },
+  {
+    id: 2523,
     rukn: "tech",
     title: "Kelgusi yili iPhone 18 yangi dizaynga ega bo'lishi mumkin",
-    time: "2026-12-22T11:10:00+05:00",
-    image: "assets/img/2521.png",
+    time: "2026-12-22T11:17:00+05:00",
+    image: "assets/img/2523.png",
     source: "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/",
     sourceLabel: "MacRumors",
     text: [
       "Yaqinda chiqqan iPhone 18 maketi orqa kamera uchun odatdagi bo‘rtib turgan qismsiz, tekis shisha panel bilan tasvirlangan. Maketni YouTube kanali Max Tech e’lon qildi, chiroq ham boshqacha joylashgan.",
       "Oddiy iPhone 18 2027-yil bahorida chiqishi kutilmoqda. Ammo bu hali rasmiy ma’lumot emas. Fevralda sizib chiqaruvchi boshqa fikr bildirgan: iPhone 18 da jiddiy dizayn o‘zgarishi bo‘lmaydi.",
-      "Shuning uchun dizayn haqida xulosa Apple rasmiy e’lon qilguncha kutish kerak."
+      "Shuning uchun dizayn haqida xulosa Apple rasmiy e’lon qilguncha kutish kerak.",
+      "Postdagi ikkinchi rasm — taxminiy illyustratsiya, rasmiy emas."
     ]
   },
   {

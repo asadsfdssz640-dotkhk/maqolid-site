@@ -13,6 +13,18 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2526,
+    rukn: "tech",
+    title: "intro uçun yangi video tayyorladim",
+    time: "2026-12-22T11:23:00+05:00",
+    image: "",
+    source: "",
+    sourceLabel: "",
+    text: [
+
+    ]
+  },
+  {
     id: 2525,
     rukn: "tech",
     title: "Anthropic Claude Opus 5.6 va Sonnet 5.6 modellarini taqdim etdi",

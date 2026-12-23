@@ -13,6 +13,19 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2535,
+    rukn: "tech",
+    title: "Google Antigravity agentlarini telefondan boşqariş ilovasini çiqardi",
+    time: "2026-12-23T10:07:00+05:00",
+    image: "assets/img/2535.jpg",
+    source: "https://news.lavx.hu/article/google-antigravity-app-now-manages-coding-agents-from-android-and-iphone",
+    sourceLabel: "",
+    text: [
+      "Googleʼning Android va iPhone uçun çiqargan ilovasi agent işini kompyuter yonida bölmasdan kuzatişga xizmat qiladi. Agent töxtab qolsa yoki vazifani tugatsa, dasturçiga bildirişnoma keladi.",
+      "Ilovada koddagi özgarişlar va test natijalarini köriş, terminal buyruqlarini tasdiqlaş yoki rad etiş mumkin. U avvalgi veb-sahifa örnini egallaydi. iPhoneʼda Google Workspace hisoblari hozirça qöllanmaydi."
+    ]
+  },
+  {
     id: 2534,
     rukn: "science",
     title: "Siçqonlar miyasidagi mavjud blyaşkalar kamaydi, xotirasi esa saqlanib qoldi",

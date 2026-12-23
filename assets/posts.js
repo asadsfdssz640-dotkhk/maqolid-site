@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2539,
+    rukn: "science",
+    title: "Tadqiqotçilar çuçuk suv baliqlarida ilk yuqumli saratonni topdi",
+    time: "2026-12-23T22:00:00+05:00",
+    image: "assets/img/2539.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+    sourceLabel: "",
+    text: [
+      "Vermont va Kvebek çegarasidagi kölda laqqa baliqlarida qora teri ösimtalari köpaygan. 2014-yilda baliqlarning qariyb uçdan birida bunday ösimtalar bor edi. Tekşiruvlar ular saraton ekanini körsatdi.",
+      "Julie Dragon boşçiligidagi tadqiqotçilar turli baliqlarning ösmasi va soğlom töqimalari DNKsini taqqosladi. Ösmalar öz egalaridan köra bir-biriga yaqinroq çiqdi: ularda baliqlarning soğlom töqimalarida yöq yuz minglab umumiy genetik farqlar bor.",
+      "Bu ösmalar har bir baliqda alohida paydo bölmaganiga, tirik saraton hujayralari ular orasida köçganiga işora qiladi. Bu — çuçuk suv baliqlarida aniqlangan ilk yuqumli saraton. Hujayralar qanday ötişi hali örganilmoqda."
+    ]
+  },
+  {
     id: 2538,
     rukn: "fun",
     title: "Meta Muse agentlari endi özaro muloqot qilib, işlarni rejalaştiradi",

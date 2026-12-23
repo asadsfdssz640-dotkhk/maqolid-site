@@ -13,6 +13,32 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2538,
+    rukn: "fun",
+    title: "Meta Muse agentlari endi özaro muloqot qilib, işlarni rejalaştiradi",
+    time: "2026-12-23T18:00:00+05:00",
+    image: "assets/img/2538.jpg",
+    source: "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    sourceLabel: "",
+    text: [
+      "Meta eʼlon qilgan Muse Networkʼda agentingizni oila aʼzosi, döst yoki hamkasbingizning agentiga ulaysiz. Ular umumiy iş uçun maʼlumot almaşib, vazifalarni muvofiqlaştiradi.",
+      "Agentlar suhbatini real vaqtda kuzatib, yönaltira olasiz. Kim bilan ulanişni va Muse qaysi maʼlumotlarni bölişişini özingiz tanlaysiz."
+    ]
+  },
+  {
+    id: 2537,
+    rukn: "useful",
+    title: "Cognition Devin kodlaş agenti uçun iPhone va iPad ilovasini çiqardi",
+    time: "2026-12-23T14:07:00+05:00",
+    image: "assets/img/2537.jpg",
+    source: "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    sourceLabel: "",
+    text: [
+      "Cognitionʼning AI kodlaş agenti endi iPhone va iPad ilovasida işlaydi. Dasturçi vazifani boşlaydi, Devin esa ilova yopilgandan keyin ham bulutda işni davom ettiradi.",
+      "Agentga yordam kerak bölsa, ilova bildirişnoma yuboradi. Dasturçi kodga kiritilayotgan özgarişlarni telefonda körib çiqib, birlaştirişi mumkin. Ilovani yuklab oliş bepul; Pro obunasi oyiga $25.99 turadi."
+    ]
+  },
+  {
     id: 2535,
     rukn: "tech",
     title: "Google Antigravity agentlarini telefondan boşqariş ilovasini çiqardi",

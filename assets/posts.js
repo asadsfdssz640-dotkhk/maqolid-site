@@ -13,6 +13,45 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2542,
+    rukn: "useful",
+    title: "Instinct Amazon mahsulotlarini tavsiya qiladi, xarid Alexaʼda davom etadi",
+    time: "2026-12-24T14:07:00+05:00",
+    image: "assets/img/2542.jpg",
+    source: "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    sourceLabel: "",
+    text: [
+      "Xizmat dastlab AQŞda, iOS va Android qurilmalaridagi iMessage hamda RCS orqali işlaydi. Amazon katalogida yuzlab million mahsulot bor.",
+      "Tavsiya oliş uçun Amazon hisobingizni Instinctʼga ulaşingiz şart emas. Xaridni davom ettiriş uçun suhbatdagi havola sizni Amazon sayti yoki ilovasidagi Alexa for Şoppinğga olib boradi."
+    ]
+  },
+  {
+    id: 2541,
+    rukn: "space",
+    title: "Webb ilk koinotdan eng qadimgi qizil nuqtani topdi",
+    time: "2026-12-24T12:03:00+05:00",
+    image: "assets/img/2541.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+    sourceLabel: "",
+    text: [
+      "Webb tasvirlaridagi kiçik qizil nuqta Katta portlaşdan atigi 400–500 million yil keyingi davrga tegişli. Ilgari maʼlum şunday obyektlar kamida 600 million yil keyingi davrdan edi.",
+      "Tadqiqotçilar uni Webbʼning COSMOS-Web dasturida olingan infraqizil tasvirlardan topdi. Bunday nuqtalarda ösayotgan qora tuynuklar bölişi mumkin, ammo bu obyekt uçun ham şu izoh töğrimi — hozirça nomaʼlum."
+    ]
+  },
+  {
+    id: 2540,
+    rukn: "tech",
+    title: "Tesla rul va pedalsiz Cybercabʼni ilk bor xususiy mijozga yetkazdi",
+    time: "2026-12-24T10:08:00+05:00",
+    image: "",
+    source: "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+    sourceLabel: "",
+    text: [
+      "Tesla rahbari Elon Muskning aytişiça, ikki örindiqli avtomobilni Austinʼdagi Tesla egalari klubi asosçisi Matt Holm olgan. Xususiy xaridorlar uçun Cybercab narxi $29 990, oylik obunasi esa $299.",
+      "Egalar undan faqat Tesla robotaksi xizmati tasdiqlangan Austin, Dallas va Miami hududlarida foydalana oladi. AQŞ yöl xavfsizligi idorasi avtomobil federal xavfsizlik standartlariga mosligini tekşirmoqda; suriştiruv hali yakunlanmagan."
+    ]
+  },
+  {
     id: 2539,
     rukn: "science",
     title: "Tadqiqotçilar çuçuk suv baliqlarida ilk yuqumli saratonni topdi",

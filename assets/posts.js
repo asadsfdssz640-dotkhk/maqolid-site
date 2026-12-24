@@ -13,6 +13,34 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2544,
+    rukn: "science",
+    title: "1972-yildan muhrdagi Oy jinslarida Yernikidan farqli oltingugurt izi çiqdi",
+    time: "2026-12-24T22:00:00+05:00",
+    image: "assets/img/2544.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+    sourceLabel: "",
+    text: [
+      "Yer va Oydagi ayrim kimyoviy izlar öxşaş bölgani uçun olimlar oltingugurt ham öxşaş çiqişini kutişgan. Ammo Oy vulqon jinslarida oltingugurt-33 — şu elementning bir turi — noodatiy kam bölib çiqdi.",
+      "Apollo 17 astronavtlari 1972-yilda Oy tuproğiga taxminan 60 santimetr çuqurlikkaça quvur kiritib, namuna olgan. Ular Yerda muhrlab saqlangan. Yarim asrdan köproq vaqt ötib, Brown universiteti olimlari undagi vulqon jinslarini sezgir asbob bilan tekşirdi.",
+      "Ölçangan oltingugurt turlari nisbati Yerdagidan keskin farq qildi. Olimlar bu farq qadimgi Oy atmosferasi yoki Oyni hosil qilgan töqnaşuv izini saqlagan bölişi mumkin, deydi. Bu talqin tasdiqlansa, Oy jinslari qanday şakllanganini aniqroq tuşuntiradi."
+    ]
+  },
+  {
+    id: 2543,
+    rukn: "fun",
+    title: "ChatGPTʼda matndan video va öyinlar uçun tovuş yaratiş mumkin",
+    time: "2026-12-24T18:00:00+05:00",
+    image: "assets/img/2543.jpg",
+    source: "https://www.arageek.com/en/chatgpt-and-codex-can-now-turn-written-prompts-into-layered-stereo-sound",
+    sourceLabel: "",
+    text: [
+      "Video yoki öyin sahnasini tasvirlab, unga mos muhit tovuşi, effekt, instrumental musiqa va nutq yaratiş mumkin. Keyingi körsatmalar bilan tovuşlarni qatlamlaş va vaqtini sozlaş ham mumkin.",
+      "OpenAI bu imkoniyatni ChatGPTʼning veb va kompyuter versiyalarida butun dunyo böylab Go rejasidan boşlab pulli foydalanuvçilarga joriy etmoqda. U «Work» rejimida işlaydi; «Instant» rejimida hozirça yöq.",
+      "Vosita ovoz klonlamaydi, qöşiq va kuylaş yaratmaydi. OpenAI har bir audio klipga körinmas SynthID belgisi qöyilişini aytadi."
+    ]
+  },
+  {
     id: 2542,
     rukn: "useful",
     title: "Instinct Amazon mahsulotlarini tavsiya qiladi, xarid Alexaʼda davom etadi",

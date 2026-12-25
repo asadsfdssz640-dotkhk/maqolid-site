@@ -13,6 +13,33 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2548,
+    rukn: "science",
+    title: "100 ta yangi signalning sakkiztasi ulkan qora tuynuklarga işora qildi",
+    time: "2026-12-25T22:00:00+05:00",
+    image: "assets/img/2548.jpg",
+    source: "https://starlust.org/100-new-gravitational-wave-signals-stun-scientists-reveal-surprising-secrets-of-black-holes/",
+    sourceLabel: "",
+    text: [
+      "Qora tuynuklar qöşilganda fazoda tarqaladigan gravitatsion tölqinlar ularning ötmişi haqida ham iz qoldiradi. Yangi signallarning sakkiztasi Quyoşdan kamida 100 baravar oğir qora tuynuklar hosil bölganiga mos keldi.",
+      "Xalqaro olimlar guruhi 2023–2025-yillardagi kuzatuvlarning sönggi 7,5 oyida AQŞ, Italiya va Yaponiyadagi detektorlar qayd etgan signallarni tekşirdi. Şu davrda 100 ta yangi signal topilib, jami soni 490 taga yetdi.",
+      "Olimlar fikriça, bunday oğir qora tuynuklar avvalgi qöşilişlardan paydo bölgan bölişi mumkin. Demak, signallar qora tuynuklar turli yöl bilan şakllanişiga işora qiladi."
+    ]
+  },
+  {
+    id: 2547,
+    rukn: "fun",
+    title: "Roblox $75 million tölaydi, 13 yoşgaça bolalarga ekran vaqtini çeklaydi",
+    time: "2026-12-25T18:00:00+05:00",
+    image: "assets/img/2547.jpg",
+    source: "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+    sourceLabel: "",
+    text: [
+      "Texas bilan kelişuvga köra, 13 yoşdan kiçik bolalar uçun ekran vaqti çeklovlari sukut böyiça örnatilişi kerak. Texas Robloxni bolalar xavfsizligi bilan boğliq masalalarda ayblab, 2025-yil noyabrida sudga bergan edi.",
+      "Roblox yoşni tekşirişni kuçaytirişi, kattalar va bolalar muloqotini çeklaşi hamda ota-ona nazoratini kengaytirişi kerak. Mustaqil auditorlar kompaniya bu şartlarga rioya etayotganini tekşiradi."
+    ]
+  },
+  {
     id: 2546,
     rukn: "useful",
     title: "Thingsʼdagi vazifalarni endi ChatGPT bilan ham boşqarasiz",

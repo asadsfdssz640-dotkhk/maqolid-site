@@ -13,6 +13,32 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2546,
+    rukn: "useful",
+    title: "Thingsʼdagi vazifalarni endi ChatGPT bilan ham boşqarasiz",
+    time: "2026-12-25T14:06:00+05:00",
+    image: "assets/img/2546.jpg",
+    source: "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    sourceLabel: "",
+    text: [
+      "Things 3.26ʼni yangilab, ulanişni sozlasangiz, AI yordamçisidan vazifa va loyihalar yaratişni söraşingiz mumkin. Ulaniş hozir ommaviy beta rejimida işlaydi.",
+      "Ikki ulaniş yöli bor: Macʼdagi mahalliy server AI ilovasiga Things maʼlumotlaringizga töliq kiriş beradi. Bulut serveri esa maʼlumotlarni öqiy olmaydi, lekin suhbat davomida vazifa va loyihalarni yaratişi yoki tahrirlaşi mumkin."
+    ]
+  },
+  {
+    id: 2545,
+    rukn: "space",
+    title: "Hubble sayyora atmosferasidan çiqayotgan vodorod yulduzga oqayotganini kördi",
+    time: "2026-12-25T12:03:00+05:00",
+    image: "assets/img/2545.jpg",
+    source: "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+    sourceLabel: "kompaniya bayonoti",
+    text: [
+      "Neptun kattaligidagi iliq DS Tucanae A b sayyorasi yulduziga 13 million kilometrdan ham yaqin joylaşgan va uni har sakkiz kunda bir aylanib çiqadi. Sayyoradan çiqayotgan vodorod kutilganidek taşqariga emas, yulduz tomonga — sekundiga 100–400 kilometr tezlikda oqmoqda.",
+      "Yerdan taxminan 140 yoruğlik yili uzoqdagi tizimni Hubble 2020-yilda ultrabinafşa nurlarda kuzatgan. Tadqiqot mualliflari gazning yulduz magnit maydoniga tuşib, yulduz tomon yönalişini kuzatuvlarni eng yaxşi tuşuntiradigan model deb hisoblaydi."
+    ]
+  },
+  {
     id: 2544,
     rukn: "science",
     title: "1972-yildan muhrdagi Oy jinslarida Yernikidan farqli oltingugurt izi çiqdi",

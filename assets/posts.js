@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2553,
+    rukn: "science",
+    title: "130 yil muzeyda turgan toşdan tasodifan 100 million yillik gul izini topişdi",
+    time: "2026-12-26T22:03:00+05:00",
+    image: "",
+    source: "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+    sourceLabel: "",
+    text: [
+      "Kansasdan olingan jins namunasida guruç donidan ham kiçik gulning izi yaşiringan ekan. Gulning özi saqlanmagan: çiriganidan keyin toş içida uning şaklini körsatuvçi böşliq qolgan.",
+      "Tadqiqotçilar boşqa bir qazilmani tekşirayotib, namunani jinsni buzmasdan içini körsatadigan mikro-CT usulida skanerladi. Böşliq tasvirini teskari aylantirib, uçta gulbarg, oltita çangçi va boşqa qismlarni körişdi.",
+      "Bu tuziliş bir pallali ösimliklar guliga xos. Olimlar uni şu turdagi gul tuzilişining eng qadimgi qaydi deb hisoblaydi. Topilma bu ösimliklarning 100 million yil avval qanday gullaganiga dalil qöşadi."
+    ]
+  },
+  {
     id: 2552,
     rukn: "fun",
     title: "Coinbase başorat bozorlarida AI agent orqali savdo qilişni yölga qöydi",

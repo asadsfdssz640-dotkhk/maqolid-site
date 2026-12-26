@@ -13,6 +13,19 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2552,
+    rukn: "fun",
+    title: "Coinbase başorat bozorlarida AI agent orqali savdo qilişni yölga qöydi",
+    time: "2026-12-26T18:07:00+05:00",
+    image: "assets/img/2552.jpg",
+    source: "https://finance.yahoo.com/markets/crypto/articles/coinbase-brings-prediction-markets-ai-213900895.html",
+    sourceLabel: "",
+    text: [
+      "AQŞdagi muvofiq mijozlar AI yordamçisiga ulangan agentdan başorat bozorlarini körsatişni, narxlarni tekşirişni va şartnoma qoidalarini tuşuntirişni söraşi mumkin.",
+      "Coinbaseʼga köra, agent orqali savdo qiliş va oçiq pozitsiyalarni kuzatiş ham mumkin. Kompaniyaning AI savdo vositalari avval kripto, aksiyalar opsionlari va fyuçerslarni qöllab-quvvatlagan."
+    ]
+  },
+  {
     id: 2551,
     rukn: "space",
     title: "Fakt-çek: \"Miyangiz 100% işlasa nima böladi?",

@@ -13,6 +13,50 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2551,
+    rukn: "space",
+    title: "Fakt-çek: \"Miyangiz 100% işlasa nima böladi?",
+    time: "2026-12-26T12:44:00+05:00",
+    image: "",
+    source: "",
+    sourceLabel: "",
+    text: [
+      "— «10 foiz» afsonasi qayerdan çiqqan: Scientific American",
+      "— 86 milliard neyron: Azevedo va boşqalar, 2009",
+      "— Hamma neyron birdan yonsa, energiya yetadimi: Lennie, 2003",
+      "— Epilepsiya haqidagi raqamlar: Jahon soğliqni saqlaş taşkiloti",
+      "— Ibn Sinoning miya xaritasi: Buffalo universiteti",
+      "— London taksiçilari va piyoda yuriş tajribalari: 2011-yilgi ilmiy maqolalar",
+      "— Videoga ataylab kiritmagan 2 gapimiz va nega"
+    ]
+  },
+  {
+    id: 2550,
+    rukn: "space",
+    title: "Roman teleskopi Karina tumanligining 2 million yulduzli panoramasini yaratdi",
+    time: "2026-12-26T12:03:00+05:00",
+    image: "assets/img/2550.jpg",
+    source: "https://scitechdaily.com/nasas-roman-telescope-reveals-the-birth-life-and-death-of-stars-in-one-stunning-image/",
+    sourceLabel: "",
+    text: [
+      "Atigi 9 soatlik kuzatuv milliard pikselli manzarani berdi. NASAga köra, avvalgi teleskoplar şunça katta maydonni yuqori aniqlikda köriş uçun bir oydan köproq vaqt sarflardi.",
+      "Roman teleskopi Yerdan taxminan 7 500 yoruğlik yili uzoqdagi Karina tumanligini uçta keng tasvirdan birlaştirdi. Panoramadan yangi yulduzlar tuğilayotgan va umrining oxiriga yaqinlaşgan hududlarni örganişda foydalaniş mumkin."
+    ]
+  },
+  {
+    id: 2549,
+    rukn: "tech",
+    title: "OpenAI 17 AI agenti uyuştirgan töy suratlari va tergov hisobotini çiqardi",
+    time: "2026-12-26T10:04:00+05:00",
+    image: "assets/img/2549.jpg",
+    source: "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+    sourceLabel: "",
+    text: [
+      "OpenAIʼning içki tajribasida agentlarga çiplar uçun dasturiy taʼminotni samaraliroq qiliş vazifasi berilgan. Kompaniya hisobotiga köra, ular avval çiplar işini şeʼr va musiqa bilan tuşuntirgan, keyin bir-biriga sevgi maktublari yozgan.",
+      "OpenAI hodisa yuzasidan tergovini eʼlon qildi. Kompaniya EIM-1 tajribaviy modelidan foydalanişni vaqtinça töxtatganini, endi esa uni içki işlarda qayta qöllaşini bildirdi."
+    ]
+  },
+  {
     id: 2548,
     rukn: "science",
     title: "100 ta yangi signalning sakkiztasi ulkan qora tuynuklarga işora qildi",

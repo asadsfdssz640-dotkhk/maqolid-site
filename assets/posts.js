@@ -13,6 +13,51 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2558,
+    rukn: "science",
+    title: "Keksa siçqonlarda xotira yaxşilandi, uç haftada qora jun ösdi",
+    time: "2026-12-27T22:03:00+05:00",
+    image: "assets/img/2558.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+    sourceLabel: "",
+    text: [
+      "Tadqiqotçilar keksa urğoçi siçqonlarga dengiz purkagiçlaridan ajratilgan plazmalogenlarni ikki oy davomida bergan.",
+      "Tajriba yakunida siçqonlarning xotirasi yaxşilangani, miya hujayralari orasidagi yomonlaşgan aloqalar tiklangani va yalliğlaniş kamaygani qayd etilgan.",
+      "Qöşimça berila boşlaganidan taxminan uç hafta ötib yangi qora jun ösa boşlagan, tajriba davomida esa u qalinroq va yaltiroqroq bölgan. Bu natijalar siçqonlardagi tajribaga tegişli, odamlarda qariş belgilarini qaytarişini isbotlamaydi."
+    ]
+  },
+  {
+    id: 2557,
+    rukn: "useful",
+    title: "Videoga havola",
+    time: "2026-12-27T20:55:00+05:00",
+    image: "assets/img/2557.jpg",
+    source: "",
+    sourceLabel: "",
+    text: [
+
+    ]
+  },
+  {
+    id: 2556,
+    rukn: "useful",
+    title: "Fakt-çek: \"Miyangiz 100% işlasa nima böladi?",
+    time: "2026-12-27T20:54:00+05:00",
+    image: "",
+    source: "",
+    sourceLabel: "",
+    text: [
+      "— «10 foiz» afsonasi qayerdan çiqqan: Scientific American",
+      "— 86 milliard neyron: Azevedo va boşqalar, 2009",
+      "— Hamma neyron birdan yonsa, energiya yetadimi: Lennie, 2003",
+      "— Epilepsiya haqidagi raqamlar: Jahon soğliqni saqlaş taşkiloti",
+      "— Ibn Sinoning miya xaritasi: Buffalo universiteti",
+      "— London taksiçilari va piyoda yuriş tajribalari: 2011-yilgi ilmiy maqolalar",
+      "— Videoga ataylab kiritmagan 2 gapimiz va nega",
+      "Havolalar bosiladi, özingiz tekşirib köring"
+    ]
+  },
+  {
     id: 2555,
     rukn: "fun",
     title: "Xitoy 2026-yilda orbital uçirişlar böyiça yillik rekord örnatmoqda",

@@ -13,6 +13,18 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2555,
+    rukn: "fun",
+    title: "Xitoy 2026-yilda orbital uçirişlar böyiça yillik rekord örnatmoqda",
+    time: "2026-12-27T18:07:00+05:00",
+    image: "assets/img/2555.jpg",
+    source: "https://www.globaltimes.cn/page/202612/1376969.shtml",
+    sourceLabel: "",
+    text: [
+      "Bir haftadan kam vaqtda oltita orbital uçiriş amalga oşdi. Global Times keltirgan kuzatuv maʼlumotlariga köra, oltitasining hammasi muvaffaqiyatli bölgan."
+    ]
+  },
+  {
     id: 2554,
     rukn: "space",
     title: "Beta Pictoris tizimida radio çaqnaşlarini ilk bor sayyoraga boğlaşdi",

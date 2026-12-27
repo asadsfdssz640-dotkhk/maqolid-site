@@ -13,6 +13,19 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2554,
+    rukn: "space",
+    title: "Beta Pictoris tizimida radio çaqnaşlarini ilk bor sayyoraga boğlaşdi",
+    time: "2026-12-27T12:03:00+05:00",
+    image: "assets/img/2554.jpg",
+    source: "https://www.sciencealert.com/astronomers-have-detected-radio-signals-coming-directly-from-an-exoplanet-for-the-first-time",
+    sourceLabel: "",
+    text: [
+      "Yerdan 64 yoruğlik yili uzoqdagi Beta Pictoris tizimida tez-tez takrorlanuvçi radio çaqnaşlari çiqdi. Tadqiqotçilar ularni mezbon yulduzga emas, ekzosayyoraga — boşqa yulduz atrofidagi sayyoraga — boğladi. Avval bunday signallarni yulduznikidan aniq ajratişmagan.",
+      "Janubiy Afrikadagi MeerKAT tizimni 2025–2026-yillarda tört marta kuzatgan. Olimlar signalni sayyora auroralari bilan boğliq deb hisoblaydi, lekin tizimdagi uç sayyoradan qaysi biri manba ekanini aytmagan."
+    ]
+  },
+  {
     id: 2553,
     rukn: "science",
     title: "130 yil muzeyda turgan toşdan tasodifan 100 million yillik gul izini topişdi",

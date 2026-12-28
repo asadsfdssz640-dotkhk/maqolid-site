@@ -13,6 +13,19 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2562,
+    rukn: "fun",
+    title: "Flova Koda AI montaj vositasi vizual effektlar bilan ham işlaydi",
+    time: "2026-12-28T18:06:00+05:00",
+    image: "assets/img/2562.jpg",
+    source: "https://markets.businessinsider.com/news-release/2026/12/28/3427583/0/en/flova-launches-koda-an-ai-video-editor-for-creating-professional-visual-effects-without-opening-after-effects-853cfw",
+    sourceLabel: "tasdiqlanmagan xabar",
+    text: [
+      "Flova kompyuter uçun Koda nomli AI video montaj vositasini çiqardi. Kompaniyaga köra, foydalanuvçi videodagi muayyan hududni tanlab, aynan öşa joyga qanday özgartiriş kiritişni oddiy sözlar bilan ayta oladi.",
+      "Katta özgarişlarda Koda avval montaj rejasini taklif qiladi va ijodkor tasdiqlagaç işga kirişadi. Flova uning vizual effektlar va harakatli grafikalar bilan ham işlaşini aytmoqda; imkoniyatlar mustaqil sinov bilan tasdiqlanmagan."
+    ]
+  },
+  {
     id: 2561,
     rukn: "tech",
     title: "Windows 11 da SSD'lar tezlashishi kutilmoqda: Microsoft yangi drayver ustida ishlamoqda",

@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2561,
+    rukn: "tech",
+    title: "Windows 11 da SSD'lar tezlashishi kutilmoqda: Microsoft yangi drayver ustida ishlamoqda",
+    time: "2026-12-28T16:40:00+05:00",
+    image: "assets/img/2561.png",
+    source: "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/",
+    sourceLabel: "Windows Latest",
+    text: [
+      "Microsoft Windows Server 2025 da sinovdan o‘tgan native NVMe drayverini Windows 11 ga olib kelishni rejalashtirmoqda. Yangi drayver SSD bilan eski SCSI tarjima qatlamisiz ishlaydi, bu esa protsessor yukini kamaytiradi.",
+      "Windows Server sinovlarida o‘qish tezligi 34% ga oshgan. Windows 11 uchun natija hali e’lon qilinmagan, shuning uchun ta’sir qanchalik bo‘lishini aytib bo‘lmaydi.",
+      "Chiqarilish sanasi hali noma’lum, lekin preview build’larda 2027-yil boshida paydo bo‘lishi mumkin."
+    ]
+  },
+  {
     id: 2558,
     rukn: "science",
     title: "Keksa siçqonlarda xotira yaxşilandi, uç haftada qora jun ösdi",

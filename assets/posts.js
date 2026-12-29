@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2563,
+    rukn: "science",
+    title: "Qon testi öpka saratonini 93,1% sezgirlik bilan aniqladi",
+    time: "2026-12-28T22:03:00+05:00",
+    image: "assets/img/2563.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
+    sourceLabel: "",
+    text: [
+      "Tel-Aviv universiteti boşçiligidagi tadqiqotda test öpka saratonining 2–4-bosqiçidagi bemorlarni soğlom odamlardan ajratdi. U saraton hujayralari qonga çiqaradigan DNK bölaklaridagi kimyoviy izlarni qidiradi.",
+      "Tadqiqotçilar 51 bemor va 52 soğlom kişining qonini tekşirdi. DNK bölaklariga yoruğlik çiqaruvçi belgi qöyib, ularni maxsus çipda skanerladi. Test bemorlarning 93,1 foizini töğri ajratdi; soğlomlarning 90,3 foizini ham töğri tanidi.",
+      "Usul DNKni ketma-ket öqişni talab qilmaydi. Kelajakda u tibbiy tasvirlarga qöşimça tekşiruv bölişi mumkin, lekin natijani kattaroq tadqiqotda tasdiqlaş kerak."
+    ]
+  },
+  {
     id: 2562,
     rukn: "fun",
     title: "Flova Koda AI montaj vositasi vizual effektlar bilan ham işlaydi",

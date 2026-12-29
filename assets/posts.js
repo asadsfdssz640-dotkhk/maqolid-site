@@ -13,6 +13,61 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2570,
+    rukn: "science",
+    title: "Qari siçqonlar bilan yaşagan yoş siçqonlar labirintda qiynaldi",
+    time: "2026-12-29T22:04:00+05:00",
+    image: "assets/img/2570.jpg",
+    source: "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+    sourceLabel: "",
+    text: [
+      "2 oylik siçqonlar 18 oylik siçqonlar bilan bir oy yaşagaç, ularning içak bakteriyalari qari siçqonlarnikiga öxşab qolgan. Yoş siçqonlar notaniş buyumlarga kamroq qiziqqan va labirintdan çiqişda tengdoşlaridan köproq qiynalgan.",
+      "Stanford Medicine va Arc Institute jamoasi birga yaşagan siçqonlarning içak mikroblarini tekşirib, xotira va yöl topiş qobiliyatini sinagan. Alohida tajribada qari siçqonlarning vagus nervi — içakdan miyaga signal eltuvçi nerv — faollaştirilgaç, ular labirintda yoş siçqonlardek harakatlangan.",
+      "Olimlar içakdagi yalliğlaniş bu signallarga xalaqit berişi mumkin, deb hisoblaydi. Bu boğliqlik hozirça siçqonlarda körsatilgan, odamlarda davolaş usuli ekanini bildirmaydi."
+    ]
+  },
+  {
+    id: 2569,
+    rukn: "science",
+    title: "540 mln yillik priapulidlar genomi evolyutsiyada barqaror qolgan",
+    time: "2026-12-29T22:03:00+05:00",
+    image: "assets/img/2569.jpg",
+    source: "https://scitechdaily.com/real-life-dune-sandworms-hold-540-million-years-of-evolutionary-secrets/",
+    sourceLabel: "",
+    text: [
+      "Priapulidlar — taşqi qoplamasini taşlab ösadigan dengiz çuvalçanglari. Ularning ikki turida genlar xromosomalar böylab öxşaş tartibda joylaşgani evolyutsiya davomida bu tuzilma ança barqaror qolganiga işora qiladi.",
+      "Tadqiqotçilar Şvetsiya sohillaridan olingan namunalar DNKsini öqib, xromosomalarini qayta tuzdi. Bir turda 13 ta, boşqasida 14 ta xromosoma bor; olimlar ulardagi genlar joylaşuvini özaro va qarindoş hayvonlar bilan soliştirdi.",
+      "Priapulidlarning qadimiy tana tuzilişi ham öxşaşligiça qolgan. Şu bois ularning genlari taşqi qoplamasini taşlab ösadigan hayvonlar ilk davrlarda qanday xilma-xillaşganini örganiş uçun qiziq."
+    ]
+  },
+  {
+    id: 2568,
+    rukn: "fun",
+    title: "Xitoy şifoxonasi PIPACni gumanoid robot nazorati ostida ilk bor ötkazdi",
+    time: "2026-12-29T18:05:00+05:00",
+    image: "assets/img/2568.jpg",
+    source: "https://global.chinadaily.com.cn/a/202612/29/WS6b338c2fe4b03ebf851a5098.html",
+    sourceLabel: "",
+    text: [
+      "PIPACda kimyoterapiya dorilari mayda aerozolga aylantirilib, yopiq qorin böşliğiga bosim ostida yuboriladi. Çongqing University Cancer Hospital jamoasi şu muolajani gumanoid robot nazorati ostida ötkazdi. Şifoxona buni dunyodagi ilk holat deb eʼlon qildi, ammo bu daʼvo mustaqil tasdiqlangani körsatilmagan.",
+      "Robot muolajani özi bajarmadi. Şifoxonaning bildirişiça, bemor beş kundan keyin uyiga çiqarilgan va tiklanişi yaxşi ketayotgan edi.",
+      "Şifoxona vakili robot nazorati tibbiyot xodimlarining xavfli taʼsirga uçraş ehtimolini kamaytirişi mumkinligini aytdi. Bu mustaqil xavfsizlik bahosi emas."
+    ]
+  },
+  {
+    id: 2567,
+    rukn: "useful",
+    title: "Pekinda gumanoid robotlar yetkazib beriş ikki baravar oşgan",
+    time: "2026-12-29T14:07:00+05:00",
+    image: "assets/img/2567.jpg",
+    source: "https://mx.ibtimes.com/beijing-humanoid-robot-production-9451",
+    sourceLabel: "",
+    text: [
+      "Pekin şahar hukumatining 28-dekabrdagi hisobotiga köra, 2026-yilda robotlar yetkazib beriş hajmi ham, sohaning işlab çiqariş qiymati ham ikki baravar oşgan. Hisobotda ular qaysi davr bilan taqqoslangani aniqlaştirilmagan.",
+      "Şaharda işlab çiqilgan ayrim robotlar hozir logistika saralaşida va zavod liniyalarida material taşişda işlatilmoqda. Pekin yiliga 200 mingtagaça robot işlab çiqariş quvvatini tayyorlamoqda va 6 mingdan ortiq robotni turli sohalarda işlatişni rejalaştirgan."
+    ]
+  },
+  {
     id: 2566,
     rukn: "space",
     title: "Webb yulduzsiz sayyora atrofida uç yöldoşga işora topdi",

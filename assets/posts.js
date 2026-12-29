@@ -13,6 +13,44 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2566,
+    rukn: "space",
+    title: "Webb yulduzsiz sayyora atrofida uç yöldoşga işora topdi",
+    time: "2026-12-29T12:03:00+05:00",
+    image: "assets/img/2566.jpg",
+    source: "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
+    sourceLabel: "",
+    text: [
+      "Harorati 2032 °C dan yuqori bölgan STORM 58 yoruğligi bir neça marta xiyol pasaydi. Bu ğalati: Orion tumanligidagi Yupiterga öxşaş jism heç bir yulduz atrofida aylanmaydi.",
+      "Webb infraqizil kuzatuvlaridagi şu pasayişlarni astronomlar kamida uçta ehtimoliy ekzoyoh — boşqa sayyora atrofidagi tabiiy yöldoş — bilan izohlamoqda. Ularning mavjudligi hali tasdiqlanmagan; bu usul yoş, issiq sayyoralar yonidan yöldoş izlaşga xizmat qilişi mumkin."
+    ]
+  },
+  {
+    id: 2565,
+    rukn: "tech",
+    title: "https://youtu.be/hU_Szk223lc",
+    time: "2026-12-29T11:30:00+05:00",
+    image: "",
+    source: "",
+    sourceLabel: "",
+    text: [
+
+    ]
+  },
+  {
+    id: 2564,
+    rukn: "tech",
+    title: "iPhone ilovasini endi Macʼsiz sinab köriş mumkin",
+    time: "2026-12-29T10:05:00+05:00",
+    image: "assets/img/2564.jpg",
+    source: "https://www.arageek.com/en/openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud-in-chatgpt",
+    sourceLabel: "",
+    text: [
+      "Codex Cloudʼda ilovani tasvirlab, uning işlaydigan prevyusini brauzerda köriş mumkin. Tugma noqulay joylaşsa, çatda uni köçirişni sörab, natijani yana sinab körasiz.",
+      "Bu imkoniyat Codex Cloudʼga kirişi bor ChatGPT Plus, Pro va Business foydalanuvçilari uçun. Prevyu iPhoneʼga ilova örnatmaydi: uni yaratiş, imzolaş va örnatiş uçun Xcode örnatilgan Mac hanuz kerak."
+    ]
+  },
+  {
     id: 2563,
     rukn: "science",
     title: "Qon testi öpka saratonini 93,1% sezgirlik bilan aniqladi",

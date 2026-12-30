@@ -13,6 +13,45 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2573,
+    rukn: "useful",
+    title: "Galaxy Buds quloqçinlari AQŞda eşitişni kuçaytirişga moslaşa oladi",
+    time: "2026-12-30T14:06:00+05:00",
+    image: "assets/img/2573.jpg",
+    source: "https://startupfortune.com/samsung-turns-galaxy-buds-pro-into-hearing-aids-for-us-owners/",
+    sourceLabel: "",
+    text: [
+      "Galaxy Buds3 Pro va Buds4 Pro egalari taxminan 5 daqiqalik testdan ötib, quloqçin tovuşlarni qanday kuçaytirişini sozlay oladi. Samsung bu funksiyani AQŞda tarqata boşladi; AQŞ dori nazorati idorasi undan retseptsiz foydalanişga ruxsat bergan.",
+      "Funksiya özida yengil yoki örtaça eşitiş pasayişi bor deb hisoblaydigan 18 yoşdan kattalar uçun möljallangan. Unga Android 17 yoki undan keyingi versiyadagi Samsung Galaxy telefoni kerak; boşqa brend telefonlari mos emas. Test taşxis örnini bosmaydi."
+    ]
+  },
+  {
+    id: 2572,
+    rukn: "space",
+    title: "Neptun ortidagi ayrim orbitalar yaşirin sayyora bilan izohlanişi mumkin",
+    time: "2026-12-30T12:03:00+05:00",
+    image: "assets/img/2572.jpg",
+    source: "https://www.sciencefocus.com/news/scientists-think-a-hidden-planet-could-be-lurking-beyond-neptune",
+    sourceLabel: "",
+    text: [
+      "Yer massasidan ikki baravargaça bölgan sayyora ayrim muzli jismlarning ğalati orbitalarini izohlaşi mumkin, lekin uni hali heç bir teleskop körmagan. Tadqiqotçilar Neptundan taşqaridagi jismlar harakatini simulyatsiyada tekşirdi.",
+      "Planet X2 deb atalgan bu faraziy sayyora modelda ayrim qiya va çözinçoq orbitalarni tuşuntirdi, ammo barça kuzatuvlarga mos kelmadi. Uning haqiqatan bor-yöqligini aniqlaş uçun qöşimça maʼlumot kerak."
+    ]
+  },
+  {
+    id: 2571,
+    rukn: "tech",
+    title: "Tesla eşik tutqiçlari böyiça tekşiruv 3,7 million avtomobilni qamradi",
+    time: "2026-12-30T10:06:00+05:00",
+    image: "assets/img/2571.jpg",
+    source: "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country",
+    sourceLabel: "",
+    text: [
+      "AQŞ yöl xavfsizligi idorasi elektron tutqiçlar işlamay qolsa, odamlar maşina içida qamalib qolişi mumkinligidan xavotirda. Idoraga kelgan 34 ta şikoyatning 29 tasida aynan şunday holat aytilgan.",
+      "Tekşiruv avval 174 mingta Model Y bilan çeklangan edi. Endi u Model S, Model X, Model 3, Model Y va Cybertruckʼni ham qamrab oladi. Bolalar maşinada qolgan törtta holatda ota-onalar ularni çiqariş uçun oynani sindirgan."
+    ]
+  },
+  {
     id: 2570,
     rukn: "science",
     title: "Qari siçqonlar bilan yaşagan yoş siçqonlar labirintda qiynaldi",

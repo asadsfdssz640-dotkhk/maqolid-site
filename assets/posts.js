@@ -13,6 +13,33 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2575,
+    rukn: "science",
+    title: "Claude 2,3 million biologik izdan sinaşga arziydigan 270 taxminni ajratdi",
+    time: "2026-12-30T22:00:00+05:00",
+    image: "assets/img/2575.jpg",
+    source: "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/",
+    sourceLabel: "",
+    text: [
+      "Bu 270 ta band kaşfiyot emas: Anthropic biologlari Claude taklif qilgan taxminlarni saralab, laboratoriyada tekşiriş uçun katalogga kiritdi.",
+      "Sunʼiy intellekt ikki oy davomida oçiq genetik va oqsil maʼlumotlarini közdan keçirdi. U topgan 2,3 millionga yaqin ehtimoliy izning qariyb 60 mingi inson körigiga yuborildi.",
+      "Masalan, akulalar burnidagi ayrim genlar ilgari tan olinmagan hid retseptorlariga aloqador bölişi mumkin. Anthropic olimlarga bu kabi taxminlarni tajribada tasdiqlaş yoki rad etiş uçun grant taklif qilmoqda. Natija AI qiziq izlarni ajrata olişini körsatadi; ularning biologik ahamiyatini esa tajriba hal qiladi."
+    ]
+  },
+  {
+    id: 2574,
+    rukn: "fun",
+    title: "1X NEO robotlarini San-Fransisko körfazidagi ilk uy egalariga yetkazmoqda",
+    time: "2026-12-30T18:00:00+05:00",
+    image: "assets/img/2574.jpg",
+    source: "https://www.arageek.com/en/1x-begins-delivering-its-neo-humanoid-robot-to-the-first-homes-in-california",
+    sourceLabel: "",
+    text: [
+      "Dastlabki NEO robotlari 1X kompaniyasining döstlari va oila aʼzolariga berilmoqda. Kompaniya maʼlumotiga köra, oldindan buyurtma boşlangan ilk beş kunda 10 mingdan ortiq kişi robotni band qilgan.",
+      "1X neçta robot yetkazganini oçiqlamadi, oddiy mijozlarga yetkazib beriş sanasi ham belgilanmagan. Işlab çiquvçilar uçun navbatdagi bosqiç 2027-yilda boşlanişi rejalangan."
+    ]
+  },
+  {
     id: 2573,
     rukn: "useful",
     title: "Galaxy Buds quloqçinlari AQŞda eşitişni kuçaytirişga moslaşa oladi",

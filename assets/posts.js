@@ -13,6 +13,19 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2577,
+    rukn: "space",
+    title: "Astronomlar yoş qizil mitti atrofida ikki super-Yerni topdi",
+    time: "2026-12-31T12:04:00+05:00",
+    image: "assets/img/2577.jpg",
+    source: "https://starlust.org/nasas-tess-data-helps-find-two-super-earths-orbiting-an-adolescent-red-dwarf-for-the-first-time/",
+    sourceLabel: "",
+    text: [
+      "Sayyoralardan biri yulduzini atigi 1,5 kunda aylanib çiqadi; taxminiy harorati 600 °C dan yuqori. U TOI-2079 b deb ataladi va Yer diametridan 1,3 baravar katta. Ikkinçi sayyora — TOI-2079 c — salqinroq, ammo unda ham harorat 200 °C ga yaqin.",
+      "Yerdan taxminan 120 yoruğlik yili uzoqdagi yulduz 1–2 milliard yoşda. Tadqiqotçilar TESS maʼlumotlarida sayyoralar yulduz oldidan ötganda yoruğlik pasayişini izlagan. Keyingi kuzatuvlar bu sayyoralarda atmosfera saqlanganmi, şuni tekşirişi mumkin."
+    ]
+  },
+  {
     id: 2576,
     rukn: "science",
     title: "Ko‘z to‘r pardasiga qo‘yiladigan 2 mm li implant ko‘rishni tiklamoqda",

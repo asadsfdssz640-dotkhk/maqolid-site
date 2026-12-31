@@ -13,6 +13,34 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2580,
+    rukn: "science",
+    title: "Kiçik qurt DNKsining 61 foizini embrionlikda yöqotadi — sababi nomaʼlum",
+    time: "2026-12-31T22:04:00+05:00",
+    image: "assets/img/2580.jpg",
+    source: "https://scitechdaily.com/this-tiny-worm-deletes-61-of-its-own-dna-and-scientists-dont-know-why/",
+    sourceLabel: "",
+    text: [
+      "Auanema rhodense rivojlanayotganda köpayiş hujayralari töliq DNKni saqlaydi, tanasining boşqa hujayralarida esa uning katta qismi yöqoladi.",
+      "Tadqiqotçilar uzun DNK bölaklarini öqib, embriondagi özgarişlarni kuzatdi. DNK tasodifiy emas, 28 ta aniq joydan kesiladi: köpayiş hujayralaridagi taxminan 180 million DNK harfidan boşqa hujayralarda 60 millionga yaqini qoladi.",
+      "Kesib taşlangan qism asosan takrorlanuvçi DNKdan iborat. Qurt nega bunday qilişi nomaʼlum; bu jarayon hujayralar genomning yirik qismlarini qanday boşqarişini örganiş uçun qiziq."
+    ]
+  },
+  {
+    id: 2579,
+    rukn: "science",
+    title: "Mayda çuvalçang DNKsining 61 foizini nega kesib taşlaşi nomaʼlum",
+    time: "2026-12-31T22:03:00+05:00",
+    image: "assets/img/2579.jpg",
+    source: "https://scitechdaily.com/this-tiny-worm-deletes-61-of-its-own-dna-and-scientists-dont-know-why/",
+    sourceLabel: "",
+    text: [
+      "Auanema rhodense çuvalçangining köp tana hujayralari DNKsining katta qismini yöqotadi. Nasl qoldiradigan hujayralari esa töliq genomni saqlab qoladi.",
+      "Tadqiqotçilar uzun DNK bölaklarini öqib, embrion rivojlanişini kuzatdi. DNK 28 ta belgilangan joydan kesilar ekan: töliq genomdagi taxminan 180 million DNK harfidan tana hujayralarida 60 millionga yaqini qoladi.",
+      "Kesib taşlangan qismning aksariyati takrorlanuvçi DNK. Olimlar çuvalçang nega bunday qilişini hali bilmaydi, lekin jarayon genomning ulkan bölaklari ham aniq boşqarilişini körsatadi."
+    ]
+  },
+  {
     id: 2578,
     rukn: "useful",
     title: "Musk SpaceX va Teslaʼda Anthropic modellariga kiriş tiklanganini aytdi",

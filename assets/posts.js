@@ -13,6 +13,19 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2578,
+    rukn: "useful",
+    title: "Musk SpaceX va Teslaʼda Anthropic modellariga kiriş tiklanganini aytdi",
+    time: "2026-12-31T14:08:00+05:00",
+    image: "assets/img/2578.jpg",
+    source: "https://ceoeconomy.com/article/musk-says-he-not-anthropic-cut-off-ai-access-amid-grok-tainted-data-di",
+    sourceLabel: "",
+    text: [
+      "Musk Xʼda SpaceX va Teslaʼda Anthropic modellariga kiriş «ifloslangan maʼlumotlar» böyiça kelişmovçilik sabab bir neça kunga töxtatilganini yozdi. Uning aytişiça, nizo tezda hal bölib, kiriş tiklangan.",
+      "Bu mojaro SpaceXʼning Anthropicʼga 2029-yilgaça bulutli hisoblaş quvvatini beriş böyiça qiymati 120,5 milliard dollargaça yetadigan kelişuvi fonida yuz berdi. «Ifloslangan maʼlumotlar» haqidagi daʼvo mustaqil tasdiqlanmagan."
+    ]
+  },
+  {
     id: 2577,
     rukn: "space",
     title: "Astronomlar yoş qizil mitti atrofida ikki super-Yerni topdi",

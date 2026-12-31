@@ -13,6 +13,21 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2576,
+    rukn: "science",
+    title: "Ko‘z to‘r pardasiga qo‘yiladigan 2 mm li implant ko‘rishni tiklamoqda",
+    time: "2026-12-31T11:09:00+05:00",
+    image: "assets/img/2576.jpg",
+    source: "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
+    sourceLabel: "Scientific American",
+    text: [
+      "Scientific American PRIMA implantini 2026-yilning eng yaxshi ixtirolari ro‘yxatiga kiritdi.",
+      "Implant ikki qismdan iborat: 2×2 mm chip ko‘z to‘r pardasi ostiga o‘rnatiladi va zararlangan fotoreseptorlar o‘rnini bosadi. Maxsus ko‘zoynak tasvirni chipga yuboradi, chip esa uni elektr signaliga aylantirib to‘r pardadagi hujayralarga uzatadi.",
+      "Klinik sinovlarda PRIMA olgan bemorlarning 80 foizida 12 oydan keyin ko‘rish sezilarli yaxshilangan.",
+      "Iyul oyida PRIMA Yevropada sotuvga ruxsat oldi. AQShda 2027-yilda ishga tushishi mumkin."
+    ]
+  },
+  {
     id: 2575,
     rukn: "science",
     title: "Claude 2,3 million biologik izdan sinaşga arziydigan 270 taxminni ajratdi",

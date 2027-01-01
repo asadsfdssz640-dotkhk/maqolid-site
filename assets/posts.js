@@ -13,6 +13,33 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2585,
+    rukn: "science",
+    title: "Miyasi yöq dengiz hayvonining oğzi atrofida nerv halqasi bor",
+    time: "2027-01-01T22:02:00+05:00",
+    image: "assets/img/2585.jpg",
+    source: "https://www.eurekalert.org/news-releases/1156947",
+    sourceLabel: "",
+    text: [
+      "Dengiz aktiniyasi öljani paypaslagiçlari bilan tutib, oğziga uzata oladi. Uning miyasi ham, orqa miyasi ham yöq. 2026-yilgi tadqiqot esa oğzi atrofida yirik neyronlar halqasini körsatdi.",
+      "Tadqiqotçilar neyronlarni yoritib, hayvonni oğiz tomondan tasvirga oldi. Söng halqadagi ikki turdagi neyronni hujayrama-hujayra tekşirdi: ularda taşqi muhitni sezuvçi retseptorlar emas, boşqa neyronlardan signal qabul qilişga oid retseptorlar bor edi.",
+      "Olimlar halqa signallarni qayta işlaşi mumkin deb hisoblaydi, lekin bu vazifa bevosita isbotlanmagan. Topilma murakkab nerv tizimlari qanday şakllanganini örganiş uçun qiziq."
+    ]
+  },
+  {
+    id: 2584,
+    rukn: "fun",
+    title: "Nyu-Yorkning yangi AI qonuni: ilk qoidabuzarlik uçun 1 million dollar jarima",
+    time: "2027-01-01T18:05:00+05:00",
+    image: "assets/img/2584.jpg",
+    source: "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    sourceLabel: "",
+    text: [
+      "RAISE Act ilğor AI modelini işlab çiquvçilardan xavfsizlik çoralarini eʼlon qilişni talab qiladi. Ular jiddiy xavfsizlik hodisasi yuz bersa, ştat boş prokuroriga xabar berişi kerak.",
+      "Birinçi qoidabuzarlik uçun boş prokuror $1 milliongaça, keyingilari uçun $3 milliongaça jarima talab qilişi mumkin. Yillik yalpi daromadi $500 milliondan oşmaydigan işlab çiquvçilar bu talablardan ozod."
+    ]
+  },
+  {
     id: 2583,
     rukn: "useful",
     title: "iPhone va iPad ilovalarini Xcode sozlamasdan yaratib, sinaş mumkin",

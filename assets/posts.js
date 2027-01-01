@@ -13,6 +13,45 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2583,
+    rukn: "useful",
+    title: "iPhone va iPad ilovalarini Xcode sozlamasdan yaratib, sinaş mumkin",
+    time: "2027-01-01T14:05:00+05:00",
+    image: "assets/img/2583.jpg",
+    source: "https://tech.yahoo.com/ai/chatgpt/articles/chatgpt-now-lets-build-iphone-191329060.html",
+    sourceLabel: "",
+    text: [
+      "Codex Cloudʼda ilovani matn bilan tasvirlaysiz va yaratiliş jarayonini kuzatasiz. Yonidagi jonli körinişda uni sinab, özgartirişlar kiritasiz. Bu iPhone yoki iPad brauzerida işlaydi.",
+      "OpenAI yordam hujjatiga köra, xizmat ChatGPT Plus, Pro va Business obunaçilari uçun oçiq. Ilovani iPhoneʼga örnatiş uçun esa eng sönggi Xcode örnatilgan Mac kerak."
+    ]
+  },
+  {
+    id: 2582,
+    rukn: "space",
+    title: "Hubble Somon Yölining uzoq hududlarida 16 ta sayyora nomzodini topdi",
+    time: "2027-01-01T12:03:00+05:00",
+    image: "assets/img/2582.jpg",
+    source: "https://www.esa.int/pl/articles/about-us/directorates/science/hubble-finds-16-candidate-extrasolar-planets-far-across-our-galaxy",
+    sourceLabel: "kompaniya bayonoti",
+    text: [
+      "Hubbleʼning bu qidiruvi Somon Yölida avvalgi muvaffaqiyatli sayyora qidiruvlaridan ham uzoqroqqa yetdi. Teleskop turli yulduzlar atrofida 16 ta ekzosayyora — boşqa yulduz atrofidagi sayyora — nomzodini topdi.",
+      "Bu jismlarning sayyora ekani hali tasdiqlanmagan. Natija esa Somon Yölining yanada uzoq hududlarida ham sayyora izlaş mumkinligini körsatadi."
+    ]
+  },
+  {
+    id: 2581,
+    rukn: "tech",
+    title: "ChatGPT Desktop maxfiylik sozlamalari öçiq bölsa ham kodni OpenAIʼga yuborgan",
+    time: "2027-01-01T10:07:00+05:00",
+    image: "assets/img/2581.jpg",
+    source: "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+    sourceLabel: "",
+    text: [
+      "Kiberxavfsizlik xatarlarini aniqlovçi Mooth Inc. xatoni sinovda aniqladi. ChatGPT Desktopʼdan Git kod repozitoriyasi bilan işlaş söralganda, ilova kod va mahalliy fayllarni OpenAIʼning analitika manziliga oçiq matnda yuborgan.",
+      "Bu maʼlumot ulaşiş sozlamalari öçirilganida ham sodir bölgan: har bir sörovdan keyin 1 MiB gaça maʼlumot ketgan. OpenAI xatoni tuzatgan. U neçta foydalanuvçiga taʼsir qilgani nomaʼlum."
+    ]
+  },
+  {
     id: 2580,
     rukn: "science",
     title: "Kiçik qurt DNKsining 61 foizini embrionlikda yöqotadi — sababi nomaʼlum",

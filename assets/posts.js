@@ -13,6 +13,20 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2589,
+    rukn: "tech",
+    title: "Figure 400 ta gumanoid robotni bitta binoga yig'di: “The Loop” markazi",
+    time: "2027-01-02T17:12:00+05:00",
+    image: "",
+    source: "https://www.notebookcheck.net/Video-400-Figure-humanoid-robots-learn-to-wash-dishes-together.1488532.0.html",
+    sourceLabel: "Notebookcheck",
+    text: [
+      "Figure AI 22-dekabr kuni “The Loop” tadqiqot markazini ochdi. Unda 400 ta Figure 03 roboti kechayu kunduz idish yuvish va uy ishlarini o‘rganadi.",
+      "Robotlar har besh daqiqada o‘z muvaffaqiyatlari va xatolarini umumiy tizimga yuboradi. Yangilangan boshqaruv siyosati esa simsiz (OTA) yo‘l bilan barcha robotlarga qaytariladi.",
+      "Tizim Figure’ning Helix AI modelining to‘liq avtonom versiyasi asosida ishlaydi. Bu haqiqiy dunyoda mustahkamlovchi o‘rganish (reinforcement learning) uchun yirik tajriba."
+    ]
+  },
+  {
     id: 2587,
     rukn: "space",
     title: "Simulyatsiya qora tuynuk yonidagi rentgen çaqnaşlariga ehtimoliy izoh berdi",

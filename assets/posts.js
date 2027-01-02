@@ -13,6 +13,32 @@
 */
 window.MAQOLID_POSTS = [
   {
+    id: 2587,
+    rukn: "space",
+    title: "Simulyatsiya qora tuynuk yonidagi rentgen çaqnaşlariga ehtimoliy izoh berdi",
+    time: "2027-01-02T12:03:00+05:00",
+    image: "assets/img/2587.jpg",
+    source: "https://scitechdaily.com/a-star-racing-at-14-the-speed-of-light-may-explain-mysterious-cosmic-eruptions/",
+    sourceLabel: "",
+    text: [
+      "Yulduz yoruğlik tezligining 14 foizida gaz diskidan ötsa, rentgen çaqnaşi yuzaga kelişi mumkin. UNLV boşçiligidagi guruh galaktika markazidagi qora tuynuk atrofida şu holatni kompyuterda sinadi.",
+      "Hisob-kitobda çaqnaşlar kuzatilganidek uzoq davom etişi uçun gaz diski noodatiy qalin, atmosferasi esa kengaygan bölişi kerak. Bu hozirça ehtimoliy izoh: olimlar yulduzning diskdan ötişini bevosita tasdiqlamagan."
+    ]
+  },
+  {
+    id: 2586,
+    rukn: "tech",
+    title: "Nyu-York AI qonuni kuçga kirdi: hodisalar haqida 72 soatda xabar",
+    time: "2027-01-02T10:07:00+05:00",
+    image: "assets/img/2586.jpg",
+    source: "https://www.arageek.com/en/new-yorks-raise-act-takes-effect-giving-ai-labs-72-hours-to-report-safety-incidents",
+    sourceLabel: "",
+    text: [
+      "RAISE qonuni kuçga kirdi. Endi yirik AI işlab çiquvçilari jiddiy xavfsizlik hodisasini aniqlasa, bu haqda 72 soat içida Nyu-York ştatiga xabar berişi şart.",
+      "Bu muddat manbada keltirilgan Kaliforniya qonunidagi 15 kundan ança qisqa. Qonun böyiça Anthropic, Google, Meta, Microsoft, OpenAI va SpaceX Super Intelligence röyxatdan ötgan."
+    ]
+  },
+  {
     id: 2585,
     rukn: "science",
     title: "Miyasi yöq dengiz hayvonining oğzi atrofida nerv halqasi bor",
